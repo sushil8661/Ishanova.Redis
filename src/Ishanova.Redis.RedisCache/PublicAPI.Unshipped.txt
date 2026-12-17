@@ -1,0 +1,799 @@
+#nullable enable
+Ishanova.Redis.RedisCache.BulkOptions
+Ishanova.Redis.RedisCache.BulkOptions.BulkOptions() -> void
+Ishanova.Redis.RedisCache.BulkOptions.MaxBatchSize.get -> int
+Ishanova.Redis.RedisCache.BulkOptions.MaxBatchSize.set -> void
+Ishanova.Redis.RedisCache.BulkOptions.MaxConcurrency.get -> int
+Ishanova.Redis.RedisCache.BulkOptions.MaxConcurrency.set -> void
+Ishanova.Redis.RedisCache.CacheCircuitState
+Ishanova.Redis.RedisCache.CacheCircuitState.Closed = 0 -> Ishanova.Redis.RedisCache.CacheCircuitState
+Ishanova.Redis.RedisCache.CacheCircuitState.HalfOpen = 2 -> Ishanova.Redis.RedisCache.CacheCircuitState
+Ishanova.Redis.RedisCache.CacheCircuitState.Open = 1 -> Ishanova.Redis.RedisCache.CacheCircuitState
+Ishanova.Redis.RedisCache.CacheConfigurationException
+Ishanova.Redis.RedisCache.CacheConfigurationException.CacheConfigurationException(string! message, System.Exception? innerException = null) -> void
+Ishanova.Redis.RedisCache.CacheDuplicateKeyHandling
+Ishanova.Redis.RedisCache.CacheDuplicateKeyHandling.Fail = 2 -> Ishanova.Redis.RedisCache.CacheDuplicateKeyHandling
+Ishanova.Redis.RedisCache.CacheDuplicateKeyHandling.Overwrite = 0 -> Ishanova.Redis.RedisCache.CacheDuplicateKeyHandling
+Ishanova.Redis.RedisCache.CacheDuplicateKeyHandling.Skip = 1 -> Ishanova.Redis.RedisCache.CacheDuplicateKeyHandling
+Ishanova.Redis.RedisCache.CacheEntryOptions
+Ishanova.Redis.RedisCache.CacheEntryOptions.<Clone>$() -> Ishanova.Redis.RedisCache.CacheEntryOptions!
+Ishanova.Redis.RedisCache.CacheEntryOptions.CacheEntryOptions() -> void
+Ishanova.Redis.RedisCache.CacheEntryOptions.EnableEarlyRefresh.get -> bool?
+Ishanova.Redis.RedisCache.CacheEntryOptions.EnableEarlyRefresh.init -> void
+Ishanova.Redis.RedisCache.CacheEntryOptions.EnableFailSafe.get -> bool?
+Ishanova.Redis.RedisCache.CacheEntryOptions.EnableFailSafe.init -> void
+Ishanova.Redis.RedisCache.CacheEntryOptions.Equals(Ishanova.Redis.RedisCache.CacheEntryOptions? other) -> bool
+Ishanova.Redis.RedisCache.CacheEntryOptions.Expiration.get -> System.TimeSpan?
+Ishanova.Redis.RedisCache.CacheEntryOptions.Expiration.init -> void
+Ishanova.Redis.RedisCache.CacheEntryOptions.FactoryTimeout.get -> System.TimeSpan?
+Ishanova.Redis.RedisCache.CacheEntryOptions.FactoryTimeout.init -> void
+Ishanova.Redis.RedisCache.CacheEntryOptions.FailSafeRetention.get -> System.TimeSpan?
+Ishanova.Redis.RedisCache.CacheEntryOptions.FailSafeRetention.init -> void
+Ishanova.Redis.RedisCache.CacheEntryOptions.FreshFor.get -> System.TimeSpan?
+Ishanova.Redis.RedisCache.CacheEntryOptions.FreshFor.init -> void
+Ishanova.Redis.RedisCache.CacheEntryOptions.Group.get -> string?
+Ishanova.Redis.RedisCache.CacheEntryOptions.Group.init -> void
+Ishanova.Redis.RedisCache.CacheEntryOptions.GroupExpiration.get -> System.TimeSpan?
+Ishanova.Redis.RedisCache.CacheEntryOptions.GroupExpiration.init -> void
+Ishanova.Redis.RedisCache.CacheEntryOptions.NotFoundExpiration.get -> System.TimeSpan?
+Ishanova.Redis.RedisCache.CacheEntryOptions.NotFoundExpiration.init -> void
+Ishanova.Redis.RedisCache.CacheEntryOptions.SlidingExpiration.get -> System.TimeSpan?
+Ishanova.Redis.RedisCache.CacheEntryOptions.SlidingExpiration.init -> void
+Ishanova.Redis.RedisCache.CacheEntryOptions.SourceVersion.get -> long?
+Ishanova.Redis.RedisCache.CacheEntryOptions.SourceVersion.init -> void
+Ishanova.Redis.RedisCache.CacheEntryOptions.TagSnapshot.get -> Ishanova.Redis.RedisCache.CacheTagSnapshot?
+Ishanova.Redis.RedisCache.CacheEntryOptions.TagSnapshot.init -> void
+Ishanova.Redis.RedisCache.CacheEntryOptions.Tags.get -> System.Collections.Generic.IReadOnlyCollection<string!>?
+Ishanova.Redis.RedisCache.CacheEntryOptions.Tags.init -> void
+Ishanova.Redis.RedisCache.CacheEntryOptions.UseDistributedLock.get -> bool?
+Ishanova.Redis.RedisCache.CacheEntryOptions.UseDistributedLock.init -> void
+Ishanova.Redis.RedisCache.CacheEntryOptions.WriteCondition.get -> Ishanova.Redis.RedisCache.CacheWriteCondition?
+Ishanova.Redis.RedisCache.CacheEntryOptions.WriteCondition.init -> void
+Ishanova.Redis.RedisCache.CacheEvent
+Ishanova.Redis.RedisCache.CacheEvent.Application.get -> string!
+Ishanova.Redis.RedisCache.CacheEvent.CacheName.get -> string!
+Ishanova.Redis.RedisCache.CacheEvent.CircuitState.get -> Ishanova.Redis.RedisCache.CacheCircuitState?
+Ishanova.Redis.RedisCache.CacheEvent.Exception.get -> System.Exception?
+Ishanova.Redis.RedisCache.CacheEvent.Failure.get -> Ishanova.Redis.RedisCache.CacheFailureReason
+Ishanova.Redis.RedisCache.CacheEvent.Group.get -> string?
+Ishanova.Redis.RedisCache.CacheEvent.Initialization.get -> Ishanova.Redis.RedisCache.CacheInitializationProgress?
+Ishanova.Redis.RedisCache.CacheEvent.Key.get -> string?
+Ishanova.Redis.RedisCache.CacheEvent.Origin.get -> Ishanova.Redis.RedisCache.CacheEventOrigin
+Ishanova.Redis.RedisCache.CacheEvent.PreviousCircuitState.get -> Ishanova.Redis.RedisCache.CacheCircuitState?
+Ishanova.Redis.RedisCache.CacheEvent.Status.get -> string?
+Ishanova.Redis.RedisCache.CacheEvent.Tag.get -> string?
+Ishanova.Redis.RedisCache.CacheEvent.Tenant.get -> string?
+Ishanova.Redis.RedisCache.CacheEvent.Timestamp.get -> System.DateTimeOffset
+Ishanova.Redis.RedisCache.CacheEvent.Type.get -> Ishanova.Redis.RedisCache.CacheEventTypes
+Ishanova.Redis.RedisCache.CacheEvent.Version.get -> string?
+Ishanova.Redis.RedisCache.CacheEventOrigin
+Ishanova.Redis.RedisCache.CacheEventOrigin.Local = 0 -> Ishanova.Redis.RedisCache.CacheEventOrigin
+Ishanova.Redis.RedisCache.CacheEventOrigin.Remote = 1 -> Ishanova.Redis.RedisCache.CacheEventOrigin
+Ishanova.Redis.RedisCache.CacheEventTypes
+Ishanova.Redis.RedisCache.CacheEventTypes.Added = 512 -> Ishanova.Redis.RedisCache.CacheEventTypes
+Ishanova.Redis.RedisCache.CacheEventTypes.All = Ishanova.Redis.RedisCache.CacheEventTypes.KeyEvents | Ishanova.Redis.RedisCache.CacheEventTypes.CacheWideEvents -> Ishanova.Redis.RedisCache.CacheEventTypes
+Ishanova.Redis.RedisCache.CacheEventTypes.CacheHit = 8 -> Ishanova.Redis.RedisCache.CacheEventTypes
+Ishanova.Redis.RedisCache.CacheEventTypes.CacheMiss = 16 -> Ishanova.Redis.RedisCache.CacheEventTypes
+Ishanova.Redis.RedisCache.CacheEventTypes.CacheWideEvents = Ishanova.Redis.RedisCache.CacheEventTypes.Initializing | Ishanova.Redis.RedisCache.CacheEventTypes.Initialized | Ishanova.Redis.RedisCache.CacheEventTypes.InitializationFailed | Ishanova.Redis.RedisCache.CacheEventTypes.Invalidated | Ishanova.Redis.RedisCache.CacheEventTypes.CircuitStateChanged | Ishanova.Redis.RedisCache.CacheEventTypes.ConnectionLost | Ishanova.Redis.RedisCache.CacheEventTypes.ConnectionRestored | Ishanova.Redis.RedisCache.CacheEventTypes.Failover -> Ishanova.Redis.RedisCache.CacheEventTypes
+Ishanova.Redis.RedisCache.CacheEventTypes.CircuitStateChanged = 16384 -> Ishanova.Redis.RedisCache.CacheEventTypes
+Ishanova.Redis.RedisCache.CacheEventTypes.ConnectionLost = 32768 -> Ishanova.Redis.RedisCache.CacheEventTypes
+Ishanova.Redis.RedisCache.CacheEventTypes.ConnectionRestored = 65536 -> Ishanova.Redis.RedisCache.CacheEventTypes
+Ishanova.Redis.RedisCache.CacheEventTypes.Evicted = 8192 -> Ishanova.Redis.RedisCache.CacheEventTypes
+Ishanova.Redis.RedisCache.CacheEventTypes.Expired = 32 -> Ishanova.Redis.RedisCache.CacheEventTypes
+Ishanova.Redis.RedisCache.CacheEventTypes.Failover = 131072 -> Ishanova.Redis.RedisCache.CacheEventTypes
+Ishanova.Redis.RedisCache.CacheEventTypes.InitializationFailed = 4 -> Ishanova.Redis.RedisCache.CacheEventTypes
+Ishanova.Redis.RedisCache.CacheEventTypes.Initialized = 2 -> Ishanova.Redis.RedisCache.CacheEventTypes
+Ishanova.Redis.RedisCache.CacheEventTypes.Initializing = 1 -> Ishanova.Redis.RedisCache.CacheEventTypes
+Ishanova.Redis.RedisCache.CacheEventTypes.Invalidated = 4096 -> Ishanova.Redis.RedisCache.CacheEventTypes
+Ishanova.Redis.RedisCache.CacheEventTypes.KeyEvents = Ishanova.Redis.RedisCache.CacheEventTypes.CacheHit | Ishanova.Redis.RedisCache.CacheEventTypes.CacheMiss | Ishanova.Redis.RedisCache.CacheEventTypes.Expired | Ishanova.Redis.RedisCache.CacheEventTypes.Refreshing | Ishanova.Redis.RedisCache.CacheEventTypes.Refreshed | Ishanova.Redis.RedisCache.CacheEventTypes.RefreshFailed | Ishanova.Redis.RedisCache.CacheEventTypes.Added | Ishanova.Redis.RedisCache.CacheEventTypes.Updated | Ishanova.Redis.RedisCache.CacheEventTypes.Removed | Ishanova.Redis.RedisCache.CacheEventTypes.Evicted -> Ishanova.Redis.RedisCache.CacheEventTypes
+Ishanova.Redis.RedisCache.CacheEventTypes.None = 0 -> Ishanova.Redis.RedisCache.CacheEventTypes
+Ishanova.Redis.RedisCache.CacheEventTypes.RefreshFailed = 256 -> Ishanova.Redis.RedisCache.CacheEventTypes
+Ishanova.Redis.RedisCache.CacheEventTypes.Refreshed = 128 -> Ishanova.Redis.RedisCache.CacheEventTypes
+Ishanova.Redis.RedisCache.CacheEventTypes.Refreshing = 64 -> Ishanova.Redis.RedisCache.CacheEventTypes
+Ishanova.Redis.RedisCache.CacheEventTypes.Removed = 2048 -> Ishanova.Redis.RedisCache.CacheEventTypes
+Ishanova.Redis.RedisCache.CacheEventTypes.Updated = 1024 -> Ishanova.Redis.RedisCache.CacheEventTypes
+Ishanova.Redis.RedisCache.CacheFactoryContext
+Ishanova.Redis.RedisCache.CacheFactoryContext.HasStaleValue.get -> bool
+Ishanova.Redis.RedisCache.CacheFactoryContext.IsBackgroundRefresh.get -> bool
+Ishanova.Redis.RedisCache.CacheFactoryContext.Key.get -> string!
+Ishanova.Redis.RedisCache.CacheFactoryResult<T>
+Ishanova.Redis.RedisCache.CacheFactoryResult<T>.CacheFactoryResult() -> void
+Ishanova.Redis.RedisCache.CacheFactoryResult<T>.Equals(Ishanova.Redis.RedisCache.CacheFactoryResult<T> other) -> bool
+Ishanova.Redis.RedisCache.CacheFactoryResult<T>.WithOptions(Ishanova.Redis.RedisCache.CacheEntryOptions! options) -> Ishanova.Redis.RedisCache.CacheFactoryResult<T>
+Ishanova.Redis.RedisCache.CacheFactoryResult<T>.WithSourceVersion(long sourceVersion) -> Ishanova.Redis.RedisCache.CacheFactoryResult<T>
+Ishanova.Redis.RedisCache.CacheFactoryTimeoutException
+Ishanova.Redis.RedisCache.CacheFactoryTimeoutException.CacheFactoryTimeoutException(System.TimeSpan timeout) -> void
+Ishanova.Redis.RedisCache.CacheFactoryTimeoutException.Timeout.get -> System.TimeSpan
+Ishanova.Redis.RedisCache.CacheFailureReason
+Ishanova.Redis.RedisCache.CacheFailureReason.AuthenticationFailed = 6 -> Ishanova.Redis.RedisCache.CacheFailureReason
+Ishanova.Redis.RedisCache.CacheFailureReason.CircuitOpen = 3 -> Ishanova.Redis.RedisCache.CacheFailureReason
+Ishanova.Redis.RedisCache.CacheFailureReason.None = 0 -> Ishanova.Redis.RedisCache.CacheFailureReason
+Ishanova.Redis.RedisCache.CacheFailureReason.PermissionDenied = 7 -> Ishanova.Redis.RedisCache.CacheFailureReason
+Ishanova.Redis.RedisCache.CacheFailureReason.RedisUnavailable = 1 -> Ishanova.Redis.RedisCache.CacheFailureReason
+Ishanova.Redis.RedisCache.CacheFailureReason.ServerError = 5 -> Ishanova.Redis.RedisCache.CacheFailureReason
+Ishanova.Redis.RedisCache.CacheFailureReason.ServerUnsupported = 4 -> Ishanova.Redis.RedisCache.CacheFailureReason
+Ishanova.Redis.RedisCache.CacheFailureReason.Timeout = 2 -> Ishanova.Redis.RedisCache.CacheFailureReason
+Ishanova.Redis.RedisCache.CacheGroupMembers
+Ishanova.Redis.RedisCache.CacheGroupMembers.CacheGroupMembers(System.Collections.Generic.IReadOnlyList<string!>! keys, int hashedKeyCount, bool isComplete) -> void
+Ishanova.Redis.RedisCache.CacheGroupMembers.Count.get -> int
+Ishanova.Redis.RedisCache.CacheGroupMembers.HashedKeyCount.get -> int
+Ishanova.Redis.RedisCache.CacheGroupMembers.IsComplete.get -> bool
+Ishanova.Redis.RedisCache.CacheGroupMembers.Keys.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Ishanova.Redis.RedisCache.CacheHealthReport
+Ishanova.Redis.RedisCache.CacheHealthReport.<Clone>$() -> Ishanova.Redis.RedisCache.CacheHealthReport!
+Ishanova.Redis.RedisCache.CacheHealthReport.CacheHealthReport(Ishanova.Redis.RedisCache.CacheHealthStatus Status, string! Description, System.TimeSpan? Latency, Ishanova.Redis.RedisCache.CacheFailureReason Failure) -> void
+Ishanova.Redis.RedisCache.CacheHealthReport.Deconstruct(out Ishanova.Redis.RedisCache.CacheHealthStatus Status, out string! Description, out System.TimeSpan? Latency, out Ishanova.Redis.RedisCache.CacheFailureReason Failure) -> void
+Ishanova.Redis.RedisCache.CacheHealthReport.Description.get -> string!
+Ishanova.Redis.RedisCache.CacheHealthReport.Description.init -> void
+Ishanova.Redis.RedisCache.CacheHealthReport.Equals(Ishanova.Redis.RedisCache.CacheHealthReport? other) -> bool
+Ishanova.Redis.RedisCache.CacheHealthReport.Failure.get -> Ishanova.Redis.RedisCache.CacheFailureReason
+Ishanova.Redis.RedisCache.CacheHealthReport.Failure.init -> void
+Ishanova.Redis.RedisCache.CacheHealthReport.Latency.get -> System.TimeSpan?
+Ishanova.Redis.RedisCache.CacheHealthReport.Latency.init -> void
+Ishanova.Redis.RedisCache.CacheHealthReport.Status.get -> Ishanova.Redis.RedisCache.CacheHealthStatus
+Ishanova.Redis.RedisCache.CacheHealthReport.Status.init -> void
+Ishanova.Redis.RedisCache.CacheHealthStatus
+Ishanova.Redis.RedisCache.CacheHealthStatus.Degraded = 1 -> Ishanova.Redis.RedisCache.CacheHealthStatus
+Ishanova.Redis.RedisCache.CacheHealthStatus.Healthy = 0 -> Ishanova.Redis.RedisCache.CacheHealthStatus
+Ishanova.Redis.RedisCache.CacheHealthStatus.Unhealthy = 2 -> Ishanova.Redis.RedisCache.CacheHealthStatus
+Ishanova.Redis.RedisCache.CacheInitializationFailure
+Ishanova.Redis.RedisCache.CacheInitializationFailure.Exception.get -> System.Exception?
+Ishanova.Redis.RedisCache.CacheInitializationFailure.Key.get -> string?
+Ishanova.Redis.RedisCache.CacheInitializationFailure.Reason.get -> string!
+Ishanova.Redis.RedisCache.CacheInitializationOptions
+Ishanova.Redis.RedisCache.CacheInitializationOptions.<Clone>$() -> Ishanova.Redis.RedisCache.CacheInitializationOptions!
+Ishanova.Redis.RedisCache.CacheInitializationOptions.CacheInitializationOptions() -> void
+Ishanova.Redis.RedisCache.CacheInitializationOptions.DetectDuplicateKeys.get -> bool
+Ishanova.Redis.RedisCache.CacheInitializationOptions.DetectDuplicateKeys.init -> void
+Ishanova.Redis.RedisCache.CacheInitializationOptions.DuplicateKeys.get -> Ishanova.Redis.RedisCache.CacheDuplicateKeyHandling
+Ishanova.Redis.RedisCache.CacheInitializationOptions.DuplicateKeys.init -> void
+Ishanova.Redis.RedisCache.CacheInitializationOptions.EntryOptions.get -> Ishanova.Redis.RedisCache.CacheEntryOptions?
+Ishanova.Redis.RedisCache.CacheInitializationOptions.EntryOptions.init -> void
+Ishanova.Redis.RedisCache.CacheInitializationOptions.Equals(Ishanova.Redis.RedisCache.CacheInitializationOptions? other) -> bool
+Ishanova.Redis.RedisCache.CacheInitializationOptions.Force.get -> bool
+Ishanova.Redis.RedisCache.CacheInitializationOptions.Force.init -> void
+Ishanova.Redis.RedisCache.CacheInitializationOptions.MaxReportedFailures.get -> int
+Ishanova.Redis.RedisCache.CacheInitializationOptions.MaxReportedFailures.init -> void
+Ishanova.Redis.RedisCache.CacheInitializationOptions.Name.get -> string!
+Ishanova.Redis.RedisCache.CacheInitializationOptions.Name.init -> void
+Ishanova.Redis.RedisCache.CacheInitializationOptions.StopOnRecordFailure.get -> bool
+Ishanova.Redis.RedisCache.CacheInitializationOptions.StopOnRecordFailure.init -> void
+Ishanova.Redis.RedisCache.CacheInitializationProgress
+Ishanova.Redis.RedisCache.CacheInitializationProgress.DuplicateKeys.get -> long
+Ishanova.Redis.RedisCache.CacheInitializationProgress.Elapsed.get -> System.TimeSpan
+Ishanova.Redis.RedisCache.CacheInitializationProgress.Name.get -> string!
+Ishanova.Redis.RedisCache.CacheInitializationProgress.RecordsFailed.get -> long
+Ishanova.Redis.RedisCache.CacheInitializationProgress.RecordsRead.get -> long
+Ishanova.Redis.RedisCache.CacheInitializationProgress.RecordsWritten.get -> long
+Ishanova.Redis.RedisCache.CacheInitializationProgress.Status.get -> Ishanova.Redis.RedisCache.CacheInitializationStatus
+Ishanova.Redis.RedisCache.CacheInitializationRecord<T>
+Ishanova.Redis.RedisCache.CacheInitializationRecord<T>.CacheInitializationRecord() -> void
+Ishanova.Redis.RedisCache.CacheInitializationRecord<T>.CacheInitializationRecord(string! Key, T Value, Ishanova.Redis.RedisCache.CacheEntryOptions? Options = null) -> void
+Ishanova.Redis.RedisCache.CacheInitializationRecord<T>.Deconstruct(out string! Key, out T Value, out Ishanova.Redis.RedisCache.CacheEntryOptions? Options) -> void
+Ishanova.Redis.RedisCache.CacheInitializationRecord<T>.Equals(Ishanova.Redis.RedisCache.CacheInitializationRecord<T> other) -> bool
+Ishanova.Redis.RedisCache.CacheInitializationRecord<T>.Key.get -> string!
+Ishanova.Redis.RedisCache.CacheInitializationRecord<T>.Key.init -> void
+Ishanova.Redis.RedisCache.CacheInitializationRecord<T>.Options.get -> Ishanova.Redis.RedisCache.CacheEntryOptions?
+Ishanova.Redis.RedisCache.CacheInitializationRecord<T>.Options.init -> void
+Ishanova.Redis.RedisCache.CacheInitializationRecord<T>.Value.get -> T
+Ishanova.Redis.RedisCache.CacheInitializationRecord<T>.Value.init -> void
+Ishanova.Redis.RedisCache.CacheInitializationResult
+Ishanova.Redis.RedisCache.CacheInitializationResult.Exception.get -> System.Exception?
+Ishanova.Redis.RedisCache.CacheInitializationResult.Failures.get -> System.Collections.Generic.IReadOnlyList<Ishanova.Redis.RedisCache.CacheInitializationFailure!>!
+Ishanova.Redis.RedisCache.CacheInitializationResult.Progress.get -> Ishanova.Redis.RedisCache.CacheInitializationProgress!
+Ishanova.Redis.RedisCache.CacheInitializationResult.Status.get -> Ishanova.Redis.RedisCache.CacheInitializationStatus
+Ishanova.Redis.RedisCache.CacheInitializationResult.Succeeded.get -> bool
+Ishanova.Redis.RedisCache.CacheInitializationSource
+Ishanova.Redis.RedisCache.CacheInitializationSource<T>
+Ishanova.Redis.RedisCache.CacheInitializationStatus
+Ishanova.Redis.RedisCache.CacheInitializationStatus.Cancelled = 5 -> Ishanova.Redis.RedisCache.CacheInitializationStatus
+Ishanova.Redis.RedisCache.CacheInitializationStatus.Completed = 1 -> Ishanova.Redis.RedisCache.CacheInitializationStatus
+Ishanova.Redis.RedisCache.CacheInitializationStatus.CompletedWithErrors = 2 -> Ishanova.Redis.RedisCache.CacheInitializationStatus
+Ishanova.Redis.RedisCache.CacheInitializationStatus.Failed = 4 -> Ishanova.Redis.RedisCache.CacheInitializationStatus
+Ishanova.Redis.RedisCache.CacheInitializationStatus.Running = 0 -> Ishanova.Redis.RedisCache.CacheInitializationStatus
+Ishanova.Redis.RedisCache.CacheInitializationStatus.Skipped = 3 -> Ishanova.Redis.RedisCache.CacheInitializationStatus
+Ishanova.Redis.RedisCache.CacheInvalidationException
+Ishanova.Redis.RedisCache.CacheInvalidationException.CacheInvalidationException(string! message, System.Collections.Generic.IReadOnlyList<string!>! failedTags, System.Collections.Generic.IReadOnlyList<string!>! succeededTags, System.Exception? innerException = null) -> void
+Ishanova.Redis.RedisCache.CacheInvalidationException.FailedTags.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Ishanova.Redis.RedisCache.CacheInvalidationException.SucceededTags.get -> System.Collections.Generic.IReadOnlyList<string!>!
+Ishanova.Redis.RedisCache.CacheInvalidationMode
+Ishanova.Redis.RedisCache.CacheInvalidationMode.Hard = 0 -> Ishanova.Redis.RedisCache.CacheInvalidationMode
+Ishanova.Redis.RedisCache.CacheInvalidationMode.Soft = 1 -> Ishanova.Redis.RedisCache.CacheInvalidationMode
+Ishanova.Redis.RedisCache.CachePurgeResult
+Ishanova.Redis.RedisCache.CachePurgeResult.<Clone>$() -> Ishanova.Redis.RedisCache.CachePurgeResult!
+Ishanova.Redis.RedisCache.CachePurgeResult.CachePurgeResult(long KeysScanned, long KeysDeleted, System.TimeSpan Duration, bool Completed) -> void
+Ishanova.Redis.RedisCache.CachePurgeResult.Completed.get -> bool
+Ishanova.Redis.RedisCache.CachePurgeResult.Completed.init -> void
+Ishanova.Redis.RedisCache.CachePurgeResult.Deconstruct(out long KeysScanned, out long KeysDeleted, out System.TimeSpan Duration, out bool Completed) -> void
+Ishanova.Redis.RedisCache.CachePurgeResult.Duration.get -> System.TimeSpan
+Ishanova.Redis.RedisCache.CachePurgeResult.Duration.init -> void
+Ishanova.Redis.RedisCache.CachePurgeResult.Equals(Ishanova.Redis.RedisCache.CachePurgeResult? other) -> bool
+Ishanova.Redis.RedisCache.CachePurgeResult.KeysDeleted.get -> long
+Ishanova.Redis.RedisCache.CachePurgeResult.KeysDeleted.init -> void
+Ishanova.Redis.RedisCache.CachePurgeResult.KeysScanned.get -> long
+Ishanova.Redis.RedisCache.CachePurgeResult.KeysScanned.init -> void
+Ishanova.Redis.RedisCache.CacheReentrancyException
+Ishanova.Redis.RedisCache.CacheReentrancyException.CacheReentrancyException(string! key) -> void
+Ishanova.Redis.RedisCache.CacheReentrancyException.Key.get -> string!
+Ishanova.Redis.RedisCache.CacheResult<T>
+Ishanova.Redis.RedisCache.CacheResult<T>.CacheResult() -> void
+Ishanova.Redis.RedisCache.CacheResult<T>.CacheResult(Ishanova.Redis.RedisCache.CacheResultStatus status, Ishanova.Redis.RedisCache.CacheValueSource source, T? value, bool isFailSafe = false, Ishanova.Redis.RedisCache.CacheWriteResult? writeResult = null, Ishanova.Redis.RedisCache.CacheFailureReason failure = Ishanova.Redis.RedisCache.CacheFailureReason.None) -> void
+Ishanova.Redis.RedisCache.CacheResult<T>.Equals(Ishanova.Redis.RedisCache.CacheResult<T> other) -> bool
+Ishanova.Redis.RedisCache.CacheResult<T>.Failure.get -> Ishanova.Redis.RedisCache.CacheFailureReason
+Ishanova.Redis.RedisCache.CacheResult<T>.HasValue.get -> bool
+Ishanova.Redis.RedisCache.CacheResult<T>.IsCacheAvailable.get -> bool
+Ishanova.Redis.RedisCache.CacheResult<T>.IsFailSafe.get -> bool
+Ishanova.Redis.RedisCache.CacheResult<T>.Source.get -> Ishanova.Redis.RedisCache.CacheValueSource
+Ishanova.Redis.RedisCache.CacheResult<T>.Status.get -> Ishanova.Redis.RedisCache.CacheResultStatus
+Ishanova.Redis.RedisCache.CacheResult<T>.Value.get -> T?
+Ishanova.Redis.RedisCache.CacheResult<T>.WriteResult.get -> Ishanova.Redis.RedisCache.CacheWriteResult?
+Ishanova.Redis.RedisCache.CacheResultStatus
+Ishanova.Redis.RedisCache.CacheResultStatus.Hit = 1 -> Ishanova.Redis.RedisCache.CacheResultStatus
+Ishanova.Redis.RedisCache.CacheResultStatus.Miss = 0 -> Ishanova.Redis.RedisCache.CacheResultStatus
+Ishanova.Redis.RedisCache.CacheResultStatus.NotFound = 3 -> Ishanova.Redis.RedisCache.CacheResultStatus
+Ishanova.Redis.RedisCache.CacheResultStatus.StaleHit = 2 -> Ishanova.Redis.RedisCache.CacheResultStatus
+Ishanova.Redis.RedisCache.CacheScopeInfo
+Ishanova.Redis.RedisCache.CacheScopeInfo.<Clone>$() -> Ishanova.Redis.RedisCache.CacheScopeInfo!
+Ishanova.Redis.RedisCache.CacheScopeInfo.CacheName.get -> string!
+Ishanova.Redis.RedisCache.CacheScopeInfo.CacheName.init -> void
+Ishanova.Redis.RedisCache.CacheScopeInfo.CacheScopeInfo(string! CacheName, Ishanova.Redis.RedisCache.CacheSharing Sharing, string! ScopeSegment, string? TenantId) -> void
+Ishanova.Redis.RedisCache.CacheScopeInfo.Deconstruct(out string! CacheName, out Ishanova.Redis.RedisCache.CacheSharing Sharing, out string! ScopeSegment, out string? TenantId) -> void
+Ishanova.Redis.RedisCache.CacheScopeInfo.Equals(Ishanova.Redis.RedisCache.CacheScopeInfo? other) -> bool
+Ishanova.Redis.RedisCache.CacheScopeInfo.ScopeSegment.get -> string!
+Ishanova.Redis.RedisCache.CacheScopeInfo.ScopeSegment.init -> void
+Ishanova.Redis.RedisCache.CacheScopeInfo.Sharing.get -> Ishanova.Redis.RedisCache.CacheSharing
+Ishanova.Redis.RedisCache.CacheScopeInfo.Sharing.init -> void
+Ishanova.Redis.RedisCache.CacheScopeInfo.TenantId.get -> string?
+Ishanova.Redis.RedisCache.CacheScopeInfo.TenantId.init -> void
+Ishanova.Redis.RedisCache.CacheSharing
+Ishanova.Redis.RedisCache.CacheSharing.Isolated = 0 -> Ishanova.Redis.RedisCache.CacheSharing
+Ishanova.Redis.RedisCache.CacheSharing.Shared = 1 -> Ishanova.Redis.RedisCache.CacheSharing
+Ishanova.Redis.RedisCache.CacheSourceOverloadedException
+Ishanova.Redis.RedisCache.CacheSourceOverloadedException.CacheSourceOverloadedException(bool whileDegraded, System.TimeSpan queueTimeout) -> void
+Ishanova.Redis.RedisCache.CacheSourceOverloadedException.QueueTimeout.get -> System.TimeSpan
+Ishanova.Redis.RedisCache.CacheSourceOverloadedException.WhileDegraded.get -> bool
+Ishanova.Redis.RedisCache.CacheTagSnapshot
+Ishanova.Redis.RedisCache.CacheTagSnapshot.GroupName.get -> string?
+Ishanova.Redis.RedisCache.CacheTagSnapshot.TagNames.get -> System.Collections.Generic.IReadOnlyCollection<string!>!
+Ishanova.Redis.RedisCache.CacheUnavailableException
+Ishanova.Redis.RedisCache.CacheUnavailableException.CacheUnavailableException(string! message, bool isOutcomeUnknown, Ishanova.Redis.RedisCache.CacheFailureReason reason, System.Exception? innerException = null) -> void
+Ishanova.Redis.RedisCache.CacheUnavailableException.CacheUnavailableException(string! message, bool isOutcomeUnknown, System.Exception? innerException = null) -> void
+Ishanova.Redis.RedisCache.CacheUnavailableException.IsOutcomeUnknown.get -> bool
+Ishanova.Redis.RedisCache.CacheUnavailableException.Reason.get -> Ishanova.Redis.RedisCache.CacheFailureReason
+Ishanova.Redis.RedisCache.CacheValueSource
+Ishanova.Redis.RedisCache.CacheValueSource.Factory = 3 -> Ishanova.Redis.RedisCache.CacheValueSource
+Ishanova.Redis.RedisCache.CacheValueSource.LocalCache = 2 -> Ishanova.Redis.RedisCache.CacheValueSource
+Ishanova.Redis.RedisCache.CacheValueSource.None = 0 -> Ishanova.Redis.RedisCache.CacheValueSource
+Ishanova.Redis.RedisCache.CacheValueSource.RedisCache = 1 -> Ishanova.Redis.RedisCache.CacheValueSource
+Ishanova.Redis.RedisCache.CacheWriteCondition
+Ishanova.Redis.RedisCache.CacheWriteCondition.Always = 0 -> Ishanova.Redis.RedisCache.CacheWriteCondition
+Ishanova.Redis.RedisCache.CacheWriteCondition.IfExists = 2 -> Ishanova.Redis.RedisCache.CacheWriteCondition
+Ishanova.Redis.RedisCache.CacheWriteCondition.IfNotExists = 1 -> Ishanova.Redis.RedisCache.CacheWriteCondition
+Ishanova.Redis.RedisCache.CacheWriteException
+Ishanova.Redis.RedisCache.CacheWriteException.CacheWriteException(Ishanova.Redis.RedisCache.CacheWriteResult! writeResult) -> void
+Ishanova.Redis.RedisCache.CacheWriteException.WriteResult.get -> Ishanova.Redis.RedisCache.CacheWriteResult!
+Ishanova.Redis.RedisCache.CacheWriteFailureReason
+Ishanova.Redis.RedisCache.CacheWriteFailureReason.AuthenticationFailed = 8 -> Ishanova.Redis.RedisCache.CacheWriteFailureReason
+Ishanova.Redis.RedisCache.CacheWriteFailureReason.CircuitOpen = 2 -> Ishanova.Redis.RedisCache.CacheWriteFailureReason
+Ishanova.Redis.RedisCache.CacheWriteFailureReason.ForeignValue = 7 -> Ishanova.Redis.RedisCache.CacheWriteFailureReason
+Ishanova.Redis.RedisCache.CacheWriteFailureReason.None = 0 -> Ishanova.Redis.RedisCache.CacheWriteFailureReason
+Ishanova.Redis.RedisCache.CacheWriteFailureReason.PayloadTooLarge = 4 -> Ishanova.Redis.RedisCache.CacheWriteFailureReason
+Ishanova.Redis.RedisCache.CacheWriteFailureReason.PermissionDenied = 9 -> Ishanova.Redis.RedisCache.CacheWriteFailureReason
+Ishanova.Redis.RedisCache.CacheWriteFailureReason.RedisUnavailable = 1 -> Ishanova.Redis.RedisCache.CacheWriteFailureReason
+Ishanova.Redis.RedisCache.CacheWriteFailureReason.SerializationFailed = 5 -> Ishanova.Redis.RedisCache.CacheWriteFailureReason
+Ishanova.Redis.RedisCache.CacheWriteFailureReason.ServerUnsupported = 6 -> Ishanova.Redis.RedisCache.CacheWriteFailureReason
+Ishanova.Redis.RedisCache.CacheWriteFailureReason.Timeout = 3 -> Ishanova.Redis.RedisCache.CacheWriteFailureReason
+Ishanova.Redis.RedisCache.CacheWriteResult
+Ishanova.Redis.RedisCache.CacheWriteResult.CacheWriteResult(Ishanova.Redis.RedisCache.CacheWriteStatus status, Ishanova.Redis.RedisCache.CacheWriteFailureReason failureReason = Ishanova.Redis.RedisCache.CacheWriteFailureReason.None, System.Exception? exception = null) -> void
+Ishanova.Redis.RedisCache.CacheWriteResult.Exception.get -> System.Exception?
+Ishanova.Redis.RedisCache.CacheWriteResult.FailureReason.get -> Ishanova.Redis.RedisCache.CacheWriteFailureReason
+Ishanova.Redis.RedisCache.CacheWriteResult.IsSuccess.get -> bool
+Ishanova.Redis.RedisCache.CacheWriteResult.Status.get -> Ishanova.Redis.RedisCache.CacheWriteStatus
+Ishanova.Redis.RedisCache.CacheWriteStatus
+Ishanova.Redis.RedisCache.CacheWriteStatus.ConditionNotMet = 4 -> Ishanova.Redis.RedisCache.CacheWriteStatus
+Ishanova.Redis.RedisCache.CacheWriteStatus.Failed = 2 -> Ishanova.Redis.RedisCache.CacheWriteStatus
+Ishanova.Redis.RedisCache.CacheWriteStatus.OutcomeUnknown = 3 -> Ishanova.Redis.RedisCache.CacheWriteStatus
+Ishanova.Redis.RedisCache.CacheWriteStatus.SupersededByNewerVersion = 1 -> Ishanova.Redis.RedisCache.CacheWriteStatus
+Ishanova.Redis.RedisCache.CacheWriteStatus.Written = 0 -> Ishanova.Redis.RedisCache.CacheWriteStatus
+Ishanova.Redis.RedisCache.CircuitBreakerOptions
+Ishanova.Redis.RedisCache.CircuitBreakerOptions.BreakDuration.get -> System.TimeSpan
+Ishanova.Redis.RedisCache.CircuitBreakerOptions.BreakDuration.set -> void
+Ishanova.Redis.RedisCache.CircuitBreakerOptions.CircuitBreakerOptions() -> void
+Ishanova.Redis.RedisCache.CircuitBreakerOptions.ConsecutiveFailureThreshold.get -> int
+Ishanova.Redis.RedisCache.CircuitBreakerOptions.ConsecutiveFailureThreshold.set -> void
+Ishanova.Redis.RedisCache.CircuitBreakerOptions.FailureRatioThreshold.get -> double
+Ishanova.Redis.RedisCache.CircuitBreakerOptions.FailureRatioThreshold.set -> void
+Ishanova.Redis.RedisCache.CircuitBreakerOptions.MinimumThroughput.get -> int
+Ishanova.Redis.RedisCache.CircuitBreakerOptions.MinimumThroughput.set -> void
+Ishanova.Redis.RedisCache.CircuitBreakerOptions.SamplingDuration.get -> System.TimeSpan
+Ishanova.Redis.RedisCache.CircuitBreakerOptions.SamplingDuration.set -> void
+Ishanova.Redis.RedisCache.EventOptions
+Ishanova.Redis.RedisCache.EventOptions.EnableRemoteNotifications.get -> bool
+Ishanova.Redis.RedisCache.EventOptions.EnableRemoteNotifications.set -> void
+Ishanova.Redis.RedisCache.EventOptions.EnableWriteNotifications.get -> bool
+Ishanova.Redis.RedisCache.EventOptions.EnableWriteNotifications.set -> void
+Ishanova.Redis.RedisCache.EventOptions.EventOptions() -> void
+Ishanova.Redis.RedisCache.EventOptions.QueueCapacity.get -> int
+Ishanova.Redis.RedisCache.EventOptions.QueueCapacity.set -> void
+Ishanova.Redis.RedisCache.ExactLruOptions
+Ishanova.Redis.RedisCache.ExactLruOptions.Capacity.get -> int?
+Ishanova.Redis.RedisCache.ExactLruOptions.Capacity.set -> void
+Ishanova.Redis.RedisCache.ExactLruOptions.Enabled.get -> bool
+Ishanova.Redis.RedisCache.ExactLruOptions.Enabled.set -> void
+Ishanova.Redis.RedisCache.ExactLruOptions.ExactLruOptions() -> void
+Ishanova.Redis.RedisCache.ExactLruOptions.Partitions.get -> int
+Ishanova.Redis.RedisCache.ExactLruOptions.Partitions.set -> void
+Ishanova.Redis.RedisCache.FailoverRecoveryOptions
+Ishanova.Redis.RedisCache.FailoverRecoveryOptions.Enabled.get -> bool
+Ishanova.Redis.RedisCache.FailoverRecoveryOptions.Enabled.set -> void
+Ishanova.Redis.RedisCache.FailoverRecoveryOptions.FailoverRecoveryOptions() -> void
+Ishanova.Redis.RedisCache.FailoverRecoveryOptions.JournalCapacity.get -> int
+Ishanova.Redis.RedisCache.FailoverRecoveryOptions.JournalCapacity.set -> void
+Ishanova.Redis.RedisCache.FailoverRecoveryOptions.ReplayWindow.get -> System.TimeSpan
+Ishanova.Redis.RedisCache.FailoverRecoveryOptions.ReplayWindow.set -> void
+Ishanova.Redis.RedisCache.HealthChecksBuilderExtensions
+Ishanova.Redis.RedisCache.ICacheSerializer
+Ishanova.Redis.RedisCache.ICacheSerializer.Deserialize<T>(System.Buffers.ReadOnlySequence<byte> source) -> T
+Ishanova.Redis.RedisCache.ICacheSerializer.Name.get -> string!
+Ishanova.Redis.RedisCache.ICacheSerializer.Serialize<T>(T value, System.Buffers.IBufferWriter<byte>! destination) -> void
+Ishanova.Redis.RedisCache.IRedisCache
+Ishanova.Redis.RedisCache.IRedisCache.CaptureTagVersionsAsync(Ishanova.Redis.RedisCache.CacheEntryOptions! options, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Ishanova.Redis.RedisCache.CacheTagSnapshot!>
+Ishanova.Redis.RedisCache.IRedisCache.CaptureTagVersionsAsync(System.Collections.Generic.IReadOnlyCollection<string!>! tags, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Ishanova.Redis.RedisCache.CacheTagSnapshot!>
+Ishanova.Redis.RedisCache.IRedisCache.Events.get -> Ishanova.Redis.RedisCache.RedisCacheEvents!
+Ishanova.Redis.RedisCache.IRedisCache.Exists(string! key) -> bool
+Ishanova.Redis.RedisCache.IRedisCache.ExistsAsync(string! key, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<bool>
+Ishanova.Redis.RedisCache.IRedisCache.ForTenant(string! tenantId) -> Ishanova.Redis.RedisCache.IRedisCache!
+Ishanova.Redis.RedisCache.IRedisCache.Get<T>(string! key) -> Ishanova.Redis.RedisCache.CacheResult<T>
+Ishanova.Redis.RedisCache.IRedisCache.GetAsync<T>(string! key, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Ishanova.Redis.RedisCache.CacheResult<T>>
+Ishanova.Redis.RedisCache.IRedisCache.GetGroupMembersAsync(string! group, int maxKeys = 10000, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Ishanova.Redis.RedisCache.CacheGroupMembers!>
+Ishanova.Redis.RedisCache.IRedisCache.GetGroupTimeToLiveAsync(string! group, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<System.TimeSpan?>
+Ishanova.Redis.RedisCache.IRedisCache.GetManyAsync<T>(System.Collections.Generic.IReadOnlyCollection<string!>! keys, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<System.Collections.Generic.IReadOnlyDictionary<string!, Ishanova.Redis.RedisCache.CacheResult<T>>!>
+Ishanova.Redis.RedisCache.IRedisCache.GetOrCreateAsync<T>(string! key, System.Func<Ishanova.Redis.RedisCache.CacheFactoryContext!, System.Threading.CancellationToken, System.Threading.Tasks.ValueTask<Ishanova.Redis.RedisCache.CacheFactoryResult<T>>>! factory, Ishanova.Redis.RedisCache.CacheEntryOptions? options = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Ishanova.Redis.RedisCache.CacheResult<T>>
+Ishanova.Redis.RedisCache.IRedisCache.GetOrCreateAsync<T>(string! key, System.Func<System.Threading.CancellationToken, System.Threading.Tasks.ValueTask<T>>! factory, Ishanova.Redis.RedisCache.CacheEntryOptions? options = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Ishanova.Redis.RedisCache.CacheResult<T>>
+Ishanova.Redis.RedisCache.IRedisCache.GetOrCreateManyAsync<T>(System.Collections.Generic.IReadOnlyCollection<string!>! keys, System.Func<System.Collections.Generic.IReadOnlyList<string!>!, System.Threading.CancellationToken, System.Threading.Tasks.ValueTask<System.Collections.Generic.IReadOnlyDictionary<string!, T>!>>! factory, Ishanova.Redis.RedisCache.CacheEntryOptions? options = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<System.Collections.Generic.IReadOnlyDictionary<string!, Ishanova.Redis.RedisCache.CacheResult<T>>!>
+Ishanova.Redis.RedisCache.IRedisCache.GetTimeToLive(string! key) -> System.TimeSpan?
+Ishanova.Redis.RedisCache.IRedisCache.GetTimeToLiveAsync(string! key, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<System.TimeSpan?>
+Ishanova.Redis.RedisCache.IRedisCache.InitializeAsync<T>(Ishanova.Redis.RedisCache.CacheInitializationSource<T>! source, Ishanova.Redis.RedisCache.CacheInitializationOptions? options = null, System.IProgress<Ishanova.Redis.RedisCache.CacheInitializationProgress!>? progress = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Ishanova.Redis.RedisCache.CacheInitializationResult!>
+Ishanova.Redis.RedisCache.IRedisCache.InvalidateAllAsync(Ishanova.Redis.RedisCache.CacheInvalidationMode mode, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Ishanova.Redis.RedisCache.IRedisCache.InvalidateAllAsync(System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Ishanova.Redis.RedisCache.IRedisCache.InvalidateGroupAsync(string! group, Ishanova.Redis.RedisCache.CacheInvalidationMode mode, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Ishanova.Redis.RedisCache.IRedisCache.InvalidateGroupAsync(string! group, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Ishanova.Redis.RedisCache.IRedisCache.InvalidateTagAsync(string! tag, Ishanova.Redis.RedisCache.CacheInvalidationMode mode, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Ishanova.Redis.RedisCache.IRedisCache.InvalidateTagAsync(string! tag, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Ishanova.Redis.RedisCache.IRedisCache.InvalidateTagsAsync(System.Collections.Generic.IReadOnlyCollection<string!>! tags, Ishanova.Redis.RedisCache.CacheInvalidationMode mode, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Ishanova.Redis.RedisCache.IRedisCache.InvalidateTagsAsync(System.Collections.Generic.IReadOnlyCollection<string!>! tags, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Ishanova.Redis.RedisCache.IRedisCache.RefreshAsync<T>(string! key, System.Func<Ishanova.Redis.RedisCache.CacheFactoryContext!, System.Threading.CancellationToken, System.Threading.Tasks.ValueTask<Ishanova.Redis.RedisCache.CacheFactoryResult<T>>>! factory, Ishanova.Redis.RedisCache.CacheEntryOptions? options = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Ishanova.Redis.RedisCache.CacheResult<T>>
+Ishanova.Redis.RedisCache.IRedisCache.Remove(string! key) -> void
+Ishanova.Redis.RedisCache.IRedisCache.RemoveAsync(string! key, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Ishanova.Redis.RedisCache.IRedisCache.RemoveManyAsync(System.Collections.Generic.IReadOnlyCollection<string!>! keys, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Ishanova.Redis.RedisCache.IRedisCache.ScheduleRefresh<T>(string! key, System.Func<Ishanova.Redis.RedisCache.CacheFactoryContext!, System.Threading.CancellationToken, System.Threading.Tasks.ValueTask<Ishanova.Redis.RedisCache.CacheFactoryResult<T>>>! factory, System.TimeSpan interval, Ishanova.Redis.RedisCache.CacheEntryOptions? options = null) -> System.IDisposable!
+Ishanova.Redis.RedisCache.IRedisCache.ScheduleRefresh<T>(string! key, System.Func<System.Threading.CancellationToken, System.Threading.Tasks.ValueTask<T>>! factory, System.TimeSpan interval, Ishanova.Redis.RedisCache.CacheEntryOptions? options = null) -> System.IDisposable!
+Ishanova.Redis.RedisCache.IRedisCache.Scope.get -> Ishanova.Redis.RedisCache.CacheScopeInfo!
+Ishanova.Redis.RedisCache.IRedisCache.Set<T>(string! key, T value, Ishanova.Redis.RedisCache.CacheEntryOptions? options = null) -> Ishanova.Redis.RedisCache.CacheWriteResult!
+Ishanova.Redis.RedisCache.IRedisCache.SetAsync<T>(string! key, T value, Ishanova.Redis.RedisCache.CacheEntryOptions? options = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Ishanova.Redis.RedisCache.CacheWriteResult!>
+Ishanova.Redis.RedisCache.IRedisCache.SetManyAsync<T>(System.Collections.Generic.IReadOnlyCollection<System.Collections.Generic.KeyValuePair<string!, T>>! items, Ishanova.Redis.RedisCache.CacheEntryOptions? options = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<System.Collections.Generic.IReadOnlyDictionary<string!, Ishanova.Redis.RedisCache.CacheWriteResult!>!>
+Ishanova.Redis.RedisCache.IRedisCache.SetTimeToLive(string! key, System.TimeSpan timeToLive) -> bool
+Ishanova.Redis.RedisCache.IRedisCache.SetTimeToLiveAsync(string! key, System.TimeSpan timeToLive, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<bool>
+Ishanova.Redis.RedisCache.IRedisCache.Touch(string! key) -> bool
+Ishanova.Redis.RedisCache.IRedisCache.TouchAsync(string! key, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<bool>
+Ishanova.Redis.RedisCache.IRedisCache.Update<T>(string! key, System.Func<T, T>! update, Ishanova.Redis.RedisCache.CacheEntryOptions? options = null) -> Ishanova.Redis.RedisCache.CacheWriteResult!
+Ishanova.Redis.RedisCache.IRedisCache.Update<T>(string! key, T value, Ishanova.Redis.RedisCache.CacheEntryOptions? options = null) -> Ishanova.Redis.RedisCache.CacheWriteResult!
+Ishanova.Redis.RedisCache.IRedisCache.UpdateAsync<T>(string! key, System.Func<T, T>! update, Ishanova.Redis.RedisCache.CacheEntryOptions? options = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Ishanova.Redis.RedisCache.CacheWriteResult!>
+Ishanova.Redis.RedisCache.IRedisCache.UpdateAsync<T>(string! key, T value, Ishanova.Redis.RedisCache.CacheEntryOptions? options = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Ishanova.Redis.RedisCache.CacheWriteResult!>
+Ishanova.Redis.RedisCache.IRedisCacheBuilder
+Ishanova.Redis.RedisCache.IRedisCacheBuilder.AddDistributedCache() -> Ishanova.Redis.RedisCache.IRedisCacheBuilder!
+Ishanova.Redis.RedisCache.IRedisCacheBuilder.AddSemanticCache(Microsoft.Extensions.Configuration.IConfiguration! configuration, System.Action<Ishanova.Redis.RedisCache.SemanticCacheOptions!>? configure = null) -> Ishanova.Redis.RedisCache.IRedisCacheBuilder!
+Ishanova.Redis.RedisCache.IRedisCacheBuilder.AddSemanticCache(System.Action<Ishanova.Redis.RedisCache.SemanticCacheOptions!>! configure) -> Ishanova.Redis.RedisCache.IRedisCacheBuilder!
+Ishanova.Redis.RedisCache.IRedisCacheBuilder.Name.get -> string!
+Ishanova.Redis.RedisCache.IRedisCacheBuilder.Services.get -> Microsoft.Extensions.DependencyInjection.IServiceCollection!
+Ishanova.Redis.RedisCache.IRedisCacheBuilder.UseSerializer(Ishanova.Redis.RedisCache.ICacheSerializer! serializer) -> Ishanova.Redis.RedisCache.IRedisCacheBuilder!
+Ishanova.Redis.RedisCache.IRedisCacheBuilder.UseSerializer<TSerializer>() -> Ishanova.Redis.RedisCache.IRedisCacheBuilder!
+Ishanova.Redis.RedisCache.IRedisCacheMaintenance
+Ishanova.Redis.RedisCache.IRedisCacheMaintenance.CheckHealthAsync(System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Ishanova.Redis.RedisCache.CacheHealthReport!>
+Ishanova.Redis.RedisCache.IRedisCacheMaintenance.PurgeScopeAsync(string? tenantId = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Ishanova.Redis.RedisCache.CachePurgeResult!>
+Ishanova.Redis.RedisCache.IRedisCacheProvider
+Ishanova.Redis.RedisCache.IRedisCacheProvider.GetCache(string! name) -> Ishanova.Redis.RedisCache.IRedisCache!
+Ishanova.Redis.RedisCache.IRedisCacheProvider.GetMaintenance(string! name) -> Ishanova.Redis.RedisCache.IRedisCacheMaintenance!
+Ishanova.Redis.RedisCache.IRedisCacheProvider.GetSemanticCache(string! name) -> Ishanova.Redis.RedisCache.Semantic.ISemanticCache!
+Ishanova.Redis.RedisCache.InitializationOptions
+Ishanova.Redis.RedisCache.InitializationOptions.InitializationOptions() -> void
+Ishanova.Redis.RedisCache.InitializationOptions.LeaseDuration.get -> System.TimeSpan
+Ishanova.Redis.RedisCache.InitializationOptions.LeaseDuration.set -> void
+Ishanova.Redis.RedisCache.InitializationOptions.WaitTimeout.get -> System.TimeSpan
+Ishanova.Redis.RedisCache.InitializationOptions.WaitTimeout.set -> void
+Ishanova.Redis.RedisCache.IshanovaRedisCache
+Ishanova.Redis.RedisCache.LocalCacheOptions
+Ishanova.Redis.RedisCache.LocalCacheOptions.Enabled.get -> bool
+Ishanova.Redis.RedisCache.LocalCacheOptions.Enabled.set -> void
+Ishanova.Redis.RedisCache.LocalCacheOptions.LocalCacheOptions() -> void
+Ishanova.Redis.RedisCache.LocalCacheOptions.MaxAge.get -> System.TimeSpan
+Ishanova.Redis.RedisCache.LocalCacheOptions.MaxAge.set -> void
+Ishanova.Redis.RedisCache.LocalCacheOptions.SizeLimitBytes.get -> long
+Ishanova.Redis.RedisCache.LocalCacheOptions.SizeLimitBytes.set -> void
+Ishanova.Redis.RedisCache.MaintenanceOptions
+Ishanova.Redis.RedisCache.MaintenanceOptions.MaintenanceOptions() -> void
+Ishanova.Redis.RedisCache.MaintenanceOptions.PurgeMaxKeysPerSecond.get -> int
+Ishanova.Redis.RedisCache.MaintenanceOptions.PurgeMaxKeysPerSecond.set -> void
+Ishanova.Redis.RedisCache.MaintenanceOptions.PurgeScanCount.get -> int
+Ishanova.Redis.RedisCache.MaintenanceOptions.PurgeScanCount.set -> void
+Ishanova.Redis.RedisCache.ReclaimOptions
+Ishanova.Redis.RedisCache.ReclaimOptions.BatchSize.get -> int
+Ishanova.Redis.RedisCache.ReclaimOptions.BatchSize.set -> void
+Ishanova.Redis.RedisCache.ReclaimOptions.BucketCount.get -> int
+Ishanova.Redis.RedisCache.ReclaimOptions.BucketCount.set -> void
+Ishanova.Redis.RedisCache.ReclaimOptions.ClaimIdleTimeout.get -> System.TimeSpan
+Ishanova.Redis.RedisCache.ReclaimOptions.ClaimIdleTimeout.set -> void
+Ishanova.Redis.RedisCache.ReclaimOptions.Enabled.get -> bool
+Ishanova.Redis.RedisCache.ReclaimOptions.Enabled.set -> void
+Ishanova.Redis.RedisCache.ReclaimOptions.PollInterval.get -> System.TimeSpan
+Ishanova.Redis.RedisCache.ReclaimOptions.PollInterval.set -> void
+Ishanova.Redis.RedisCache.ReclaimOptions.ReclaimOptions() -> void
+Ishanova.Redis.RedisCache.ReclaimOptions.StreamMaxLength.get -> int
+Ishanova.Redis.RedisCache.ReclaimOptions.StreamMaxLength.set -> void
+Ishanova.Redis.RedisCache.RedisCacheEvents
+Ishanova.Redis.RedisCache.RedisCacheEvents.DroppedEventCount.get -> long
+Ishanova.Redis.RedisCache.RedisCacheEvents.Subscribe(Ishanova.Redis.RedisCache.CacheEventTypes types, System.Action<Ishanova.Redis.RedisCache.CacheEvent!>! handler) -> System.IDisposable!
+Ishanova.Redis.RedisCache.RedisCacheEvents.Subscribe(Ishanova.Redis.RedisCache.CacheEventTypes types, System.Func<Ishanova.Redis.RedisCache.CacheEvent!, System.Threading.CancellationToken, System.Threading.Tasks.ValueTask>! handler) -> System.IDisposable!
+Ishanova.Redis.RedisCache.RedisCacheEvents.SubscribedTypes.get -> Ishanova.Redis.RedisCache.CacheEventTypes
+Ishanova.Redis.RedisCache.RedisCacheException
+Ishanova.Redis.RedisCache.RedisCacheException.RedisCacheException(string! message, System.Exception? innerException = null) -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions
+Ishanova.Redis.RedisCache.RedisCacheOptions.ApplicationId.get -> string?
+Ishanova.Redis.RedisCache.RedisCacheOptions.ApplicationId.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.BoundedStaleness.get -> System.TimeSpan
+Ishanova.Redis.RedisCache.RedisCacheOptions.BoundedStaleness.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.Bulk.get -> Ishanova.Redis.RedisCache.BulkOptions!
+Ishanova.Redis.RedisCache.RedisCacheOptions.Bulk.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.CircuitBreaker.get -> Ishanova.Redis.RedisCache.CircuitBreakerOptions!
+Ishanova.Redis.RedisCache.RedisCacheOptions.CircuitBreaker.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.CompressionThresholdBytes.get -> int
+Ishanova.Redis.RedisCache.RedisCacheOptions.CompressionThresholdBytes.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.ConfigurationOptions.get -> StackExchange.Redis.ConfigurationOptions?
+Ishanova.Redis.RedisCache.RedisCacheOptions.ConfigurationOptions.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.ConnectionFactory.get -> System.Func<System.IServiceProvider!, StackExchange.Redis.IConnectionMultiplexer!>?
+Ishanova.Redis.RedisCache.RedisCacheOptions.ConnectionFactory.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.ConnectionString.get -> string?
+Ishanova.Redis.RedisCache.RedisCacheOptions.ConnectionString.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.DefaultEntryOptions.get -> Ishanova.Redis.RedisCache.CacheEntryOptions!
+Ishanova.Redis.RedisCache.RedisCacheOptions.DefaultEntryOptions.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.EarlyRefreshBeta.get -> double
+Ishanova.Redis.RedisCache.RedisCacheOptions.EarlyRefreshBeta.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.EnableScopeInvalidation.get -> bool
+Ishanova.Redis.RedisCache.RedisCacheOptions.EnableScopeInvalidation.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.Events.get -> Ishanova.Redis.RedisCache.EventOptions!
+Ishanova.Redis.RedisCache.RedisCacheOptions.Events.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.ExactLru.get -> Ishanova.Redis.RedisCache.ExactLruOptions!
+Ishanova.Redis.RedisCache.RedisCacheOptions.ExactLru.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.FailoverRecovery.get -> Ishanova.Redis.RedisCache.FailoverRecoveryOptions!
+Ishanova.Redis.RedisCache.RedisCacheOptions.FailoverRecovery.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.HashKeys.get -> bool
+Ishanova.Redis.RedisCache.RedisCacheOptions.HashKeys.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.IncludeCommandDetailsInExceptions.get -> bool
+Ishanova.Redis.RedisCache.RedisCacheOptions.IncludeCommandDetailsInExceptions.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.Initialization.get -> Ishanova.Redis.RedisCache.InitializationOptions!
+Ishanova.Redis.RedisCache.RedisCacheOptions.Initialization.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.InvalidationRetry.get -> Ishanova.Redis.RedisCache.RetryOptions!
+Ishanova.Redis.RedisCache.RedisCacheOptions.InvalidationRetry.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.JitterRatio.get -> double
+Ishanova.Redis.RedisCache.RedisCacheOptions.JitterRatio.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.KeyPrefix.get -> string!
+Ishanova.Redis.RedisCache.RedisCacheOptions.KeyPrefix.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.LeaseSafetyMargin.get -> System.TimeSpan
+Ishanova.Redis.RedisCache.RedisCacheOptions.LeaseSafetyMargin.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.LocalCache.get -> Ishanova.Redis.RedisCache.LocalCacheOptions!
+Ishanova.Redis.RedisCache.RedisCacheOptions.LocalCache.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.LockWaitTimeout.get -> System.TimeSpan?
+Ishanova.Redis.RedisCache.RedisCacheOptions.LockWaitTimeout.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.Maintenance.get -> Ishanova.Redis.RedisCache.MaintenanceOptions!
+Ishanova.Redis.RedisCache.RedisCacheOptions.Maintenance.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.MaxConcurrentBackgroundRefreshes.get -> int
+Ishanova.Redis.RedisCache.RedisCacheOptions.MaxConcurrentBackgroundRefreshes.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.MaxEntryLifetime.get -> System.TimeSpan
+Ishanova.Redis.RedisCache.RedisCacheOptions.MaxEntryLifetime.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.MaxPayloadBytes.get -> int
+Ishanova.Redis.RedisCache.RedisCacheOptions.MaxPayloadBytes.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.MaxTagLength.get -> int
+Ishanova.Redis.RedisCache.RedisCacheOptions.MaxTagLength.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.MaxTagsPerEntry.get -> int
+Ishanova.Redis.RedisCache.RedisCacheOptions.MaxTagsPerEntry.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.Namespace.get -> string!
+Ishanova.Redis.RedisCache.RedisCacheOptions.Namespace.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.Reclaim.get -> Ishanova.Redis.RedisCache.ReclaimOptions!
+Ishanova.Redis.RedisCache.RedisCacheOptions.Reclaim.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.RedisCacheOptions() -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.RefreshFailureBackoff.get -> System.TimeSpan
+Ishanova.Redis.RedisCache.RedisCacheOptions.RefreshFailureBackoff.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.RequireTenant.get -> bool
+Ishanova.Redis.RedisCache.RedisCacheOptions.RequireTenant.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.SchemaVersion.get -> int
+Ishanova.Redis.RedisCache.RedisCacheOptions.SchemaVersion.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.ScopeEpochShards.get -> int
+Ishanova.Redis.RedisCache.RedisCacheOptions.ScopeEpochShards.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.SharedScopeName.get -> string?
+Ishanova.Redis.RedisCache.RedisCacheOptions.SharedScopeName.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.Sharing.get -> Ishanova.Redis.RedisCache.CacheSharing
+Ishanova.Redis.RedisCache.RedisCacheOptions.Sharing.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.SourceConcurrency.get -> Ishanova.Redis.RedisCache.SourceConcurrencyOptions!
+Ishanova.Redis.RedisCache.RedisCacheOptions.SourceConcurrency.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.TagValidation.get -> Ishanova.Redis.RedisCache.TagValidationMode
+Ishanova.Redis.RedisCache.RedisCacheOptions.TagValidation.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.ThrowOnReadFailure.get -> bool
+Ishanova.Redis.RedisCache.RedisCacheOptions.ThrowOnReadFailure.set -> void
+Ishanova.Redis.RedisCache.RedisCacheOptions.ThrowOnWriteFailure.get -> bool
+Ishanova.Redis.RedisCache.RedisCacheOptions.ThrowOnWriteFailure.set -> void
+Ishanova.Redis.RedisCache.RedisCacheRuntime
+Ishanova.Redis.RedisCache.RedisCacheRuntime.DefaultCache.get -> Ishanova.Redis.RedisCache.IRedisCache!
+Ishanova.Redis.RedisCache.RedisCacheRuntime.Dispose() -> void
+Ishanova.Redis.RedisCache.RedisCacheRuntime.DisposeAsync() -> System.Threading.Tasks.ValueTask
+Ishanova.Redis.RedisCache.RedisCacheRuntime.GetCache(string! name) -> Ishanova.Redis.RedisCache.IRedisCache!
+Ishanova.Redis.RedisCache.RedisCacheRuntime.GetDistributedCache(string! name) -> Microsoft.Extensions.Caching.Distributed.IDistributedCache!
+Ishanova.Redis.RedisCache.RedisCacheRuntime.GetMaintenance(string! name) -> Ishanova.Redis.RedisCache.IRedisCacheMaintenance!
+Ishanova.Redis.RedisCache.RedisCacheRuntime.GetSemanticCache(string! name) -> Ishanova.Redis.RedisCache.Semantic.ISemanticCache!
+Ishanova.Redis.RedisCache.RedisCacheRuntimeBuilder
+Ishanova.Redis.RedisCache.RedisCacheRuntimeBuilder.AddCache(System.Action<Ishanova.Redis.RedisCache.RedisCacheOptions!>! configure) -> Ishanova.Redis.RedisCache.IRedisCacheBuilder!
+Ishanova.Redis.RedisCache.RedisCacheRuntimeBuilder.AddCache(string! name, System.Action<Ishanova.Redis.RedisCache.RedisCacheOptions!>! configure) -> Ishanova.Redis.RedisCache.IRedisCacheBuilder!
+Ishanova.Redis.RedisCache.RedisCacheRuntimeBuilder.UseEmbeddingGenerator(Microsoft.Extensions.AI.IEmbeddingGenerator<string!, Microsoft.Extensions.AI.Embedding<float>!>! generator) -> Ishanova.Redis.RedisCache.RedisCacheRuntimeBuilder!
+Ishanova.Redis.RedisCache.RedisCacheRuntimeBuilder.UseLoggerFactory(Microsoft.Extensions.Logging.ILoggerFactory! loggerFactory) -> Ishanova.Redis.RedisCache.RedisCacheRuntimeBuilder!
+Ishanova.Redis.RedisCache.RetryOptions
+Ishanova.Redis.RedisCache.RetryOptions.BaseDelay.get -> System.TimeSpan
+Ishanova.Redis.RedisCache.RetryOptions.BaseDelay.set -> void
+Ishanova.Redis.RedisCache.RetryOptions.MaxRetries.get -> int
+Ishanova.Redis.RedisCache.RetryOptions.MaxRetries.set -> void
+Ishanova.Redis.RedisCache.RetryOptions.RetryOptions() -> void
+Ishanova.Redis.RedisCache.Semantic.ISemanticCache
+Ishanova.Redis.RedisCache.Semantic.ISemanticCache.ExistsAsync(Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest! request, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<bool>
+Ishanova.Redis.RedisCache.Semantic.ISemanticCache.ForTenant(string! tenantId) -> Ishanova.Redis.RedisCache.Semantic.ISemanticCache!
+Ishanova.Redis.RedisCache.Semantic.ISemanticCache.GetAsync<T>(Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest! request, Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions? options = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Ishanova.Redis.RedisCache.Semantic.SemanticCacheResult<T>>
+Ishanova.Redis.RedisCache.Semantic.ISemanticCache.GetManyAsync<T>(System.Collections.Generic.IReadOnlyList<Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest!>! requests, Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions? options = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<System.Collections.Generic.IReadOnlyList<Ishanova.Redis.RedisCache.Semantic.SemanticCacheResult<T>>!>
+Ishanova.Redis.RedisCache.Semantic.ISemanticCache.GetOrCreateAsync<T>(Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest! request, System.Func<System.Threading.CancellationToken, System.Threading.Tasks.ValueTask<Ishanova.Redis.RedisCache.CacheFactoryResult<T>>>! factory, Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions? options = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Ishanova.Redis.RedisCache.Semantic.SemanticCacheResult<T>>
+Ishanova.Redis.RedisCache.Semantic.ISemanticCache.GetOrCreateAsync<T>(Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest! request, System.Func<System.Threading.CancellationToken, System.Threading.Tasks.ValueTask<T>>! factory, Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions? options = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Ishanova.Redis.RedisCache.Semantic.SemanticCacheResult<T>>
+Ishanova.Redis.RedisCache.Semantic.ISemanticCache.GetTimeToLiveAsync(Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest! request, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<System.TimeSpan?>
+Ishanova.Redis.RedisCache.Semantic.ISemanticCache.InvalidateAllAsync(Ishanova.Redis.RedisCache.CacheInvalidationMode mode, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Ishanova.Redis.RedisCache.Semantic.ISemanticCache.InvalidateAllAsync(System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Ishanova.Redis.RedisCache.Semantic.ISemanticCache.InvalidateGroupAsync(string! group, Ishanova.Redis.RedisCache.CacheInvalidationMode mode = Ishanova.Redis.RedisCache.CacheInvalidationMode.Hard, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Ishanova.Redis.RedisCache.Semantic.ISemanticCache.InvalidateTagAsync(string! tag, Ishanova.Redis.RedisCache.CacheInvalidationMode mode, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Ishanova.Redis.RedisCache.Semantic.ISemanticCache.InvalidateTagAsync(string! tag, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Ishanova.Redis.RedisCache.Semantic.ISemanticCache.RemoveAsync(Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest! request, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Ishanova.Redis.RedisCache.Semantic.ISemanticCache.RemoveManyAsync(System.Collections.Generic.IReadOnlyList<Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest!>! requests, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask
+Ishanova.Redis.RedisCache.Semantic.ISemanticCache.SetAsync<T>(Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest! request, T value, Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions? options = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Ishanova.Redis.RedisCache.CacheWriteResult!>
+Ishanova.Redis.RedisCache.Semantic.ISemanticCache.SetManyAsync<T>(System.Collections.Generic.IReadOnlyList<System.Collections.Generic.KeyValuePair<Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest!, T>>! items, Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions? options = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<System.Collections.Generic.IReadOnlyList<Ishanova.Redis.RedisCache.CacheWriteResult!>!>
+Ishanova.Redis.RedisCache.Semantic.ISemanticCache.SetTimeToLiveAsync(Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest! request, System.TimeSpan timeToLive, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<bool>
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions.<Clone>$() -> Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions!
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions.AllowSemanticMatch.get -> bool
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions.AllowSemanticMatch.init -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions.Equals(Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions? other) -> bool
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions.Expiration.get -> System.TimeSpan?
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions.Expiration.init -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions.Group.get -> string?
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions.Group.init -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions.GroupExpiration.get -> System.TimeSpan?
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions.GroupExpiration.init -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions.MinSimilarity.get -> double?
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions.MinSimilarity.init -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions.NotFoundExpiration.get -> System.TimeSpan?
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions.NotFoundExpiration.init -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions.SemanticCacheEntryOptions() -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions.Tags.get -> System.Collections.Generic.IReadOnlyCollection<string!>?
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions.Tags.init -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest.<Clone>$() -> Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest!
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest.Deconstruct(out string! Prompt, out string! ModelId) -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest.Equals(Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest? other) -> bool
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest.ModelId.get -> string!
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest.ModelId.init -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest.Parameters.get -> System.Collections.Generic.IReadOnlyDictionary<string!, string!>?
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest.Parameters.init -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest.Prompt.get -> string!
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest.Prompt.init -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest.SemanticCacheRequest(string! Prompt, string! ModelId) -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheResult<T>
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheResult<T>.Equals(Ishanova.Redis.RedisCache.Semantic.SemanticCacheResult<T> other) -> bool
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheResult<T>.Failure.get -> Ishanova.Redis.RedisCache.CacheFailureReason
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheResult<T>.HasValue.get -> bool
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheResult<T>.MatchKind.get -> Ishanova.Redis.RedisCache.Semantic.SemanticMatchKind
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheResult<T>.SemanticCacheResult() -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheResult<T>.Similarity.get -> double?
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheResult<T>.Source.get -> Ishanova.Redis.RedisCache.CacheValueSource
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheResult<T>.Status.get -> Ishanova.Redis.RedisCache.CacheResultStatus
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheResult<T>.Value.get -> T?
+Ishanova.Redis.RedisCache.Semantic.SemanticCacheResult<T>.WriteResult.get -> Ishanova.Redis.RedisCache.CacheWriteResult?
+Ishanova.Redis.RedisCache.Semantic.SemanticMatchKind
+Ishanova.Redis.RedisCache.Semantic.SemanticMatchKind.Exact = 1 -> Ishanova.Redis.RedisCache.Semantic.SemanticMatchKind
+Ishanova.Redis.RedisCache.Semantic.SemanticMatchKind.None = 0 -> Ishanova.Redis.RedisCache.Semantic.SemanticMatchKind
+Ishanova.Redis.RedisCache.Semantic.SemanticMatchKind.Semantic = 2 -> Ishanova.Redis.RedisCache.Semantic.SemanticMatchKind
+Ishanova.Redis.RedisCache.SemanticCacheOptions
+Ishanova.Redis.RedisCache.SemanticCacheOptions.CandidateCount.get -> int
+Ishanova.Redis.RedisCache.SemanticCacheOptions.CandidateCount.set -> void
+Ishanova.Redis.RedisCache.SemanticCacheOptions.DefaultExpiration.get -> System.TimeSpan
+Ishanova.Redis.RedisCache.SemanticCacheOptions.DefaultExpiration.set -> void
+Ishanova.Redis.RedisCache.SemanticCacheOptions.Dimensions.get -> int
+Ishanova.Redis.RedisCache.SemanticCacheOptions.Dimensions.set -> void
+Ishanova.Redis.RedisCache.SemanticCacheOptions.HnswEfConstruction.get -> int
+Ishanova.Redis.RedisCache.SemanticCacheOptions.HnswEfConstruction.set -> void
+Ishanova.Redis.RedisCache.SemanticCacheOptions.HnswM.get -> int
+Ishanova.Redis.RedisCache.SemanticCacheOptions.HnswM.set -> void
+Ishanova.Redis.RedisCache.SemanticCacheOptions.MinSimilarity.get -> double
+Ishanova.Redis.RedisCache.SemanticCacheOptions.MinSimilarity.set -> void
+Ishanova.Redis.RedisCache.SemanticCacheOptions.SemanticCacheOptions() -> void
+Ishanova.Redis.RedisCache.ServiceCollectionExtensions
+Ishanova.Redis.RedisCache.SourceConcurrencyOptions
+Ishanova.Redis.RedisCache.SourceConcurrencyOptions.MaxConcurrentFactoryCalls.get -> int?
+Ishanova.Redis.RedisCache.SourceConcurrencyOptions.MaxConcurrentFactoryCalls.set -> void
+Ishanova.Redis.RedisCache.SourceConcurrencyOptions.MaxConcurrentFactoryCallsWhileDegraded.get -> int
+Ishanova.Redis.RedisCache.SourceConcurrencyOptions.MaxConcurrentFactoryCallsWhileDegraded.set -> void
+Ishanova.Redis.RedisCache.SourceConcurrencyOptions.QueueTimeout.get -> System.TimeSpan
+Ishanova.Redis.RedisCache.SourceConcurrencyOptions.QueueTimeout.set -> void
+Ishanova.Redis.RedisCache.SourceConcurrencyOptions.SourceConcurrencyOptions() -> void
+Ishanova.Redis.RedisCache.SystemTextJsonCacheSerializer
+Ishanova.Redis.RedisCache.SystemTextJsonCacheSerializer.Deserialize<T>(System.Buffers.ReadOnlySequence<byte> source) -> T
+Ishanova.Redis.RedisCache.SystemTextJsonCacheSerializer.Name.get -> string!
+Ishanova.Redis.RedisCache.SystemTextJsonCacheSerializer.Serialize<T>(T value, System.Buffers.IBufferWriter<byte>! destination) -> void
+Ishanova.Redis.RedisCache.SystemTextJsonCacheSerializer.SystemTextJsonCacheSerializer() -> void
+Ishanova.Redis.RedisCache.SystemTextJsonCacheSerializer.SystemTextJsonCacheSerializer(System.Text.Json.JsonSerializerOptions! options) -> void
+Ishanova.Redis.RedisCache.TagValidationMode
+Ishanova.Redis.RedisCache.TagValidationMode.Bounded = 1 -> Ishanova.Redis.RedisCache.TagValidationMode
+Ishanova.Redis.RedisCache.TagValidationMode.Strict = 0 -> Ishanova.Redis.RedisCache.TagValidationMode
+const Ishanova.Redis.RedisCache.HealthChecksBuilderExtensions.DefaultNamePrefix = "ishanova-redis-cache" -> string!
+override Ishanova.Redis.RedisCache.CacheEntryOptions.Equals(object? obj) -> bool
+override Ishanova.Redis.RedisCache.CacheEntryOptions.GetHashCode() -> int
+override Ishanova.Redis.RedisCache.CacheEntryOptions.ToString() -> string!
+override Ishanova.Redis.RedisCache.CacheEvent.ToString() -> string!
+override Ishanova.Redis.RedisCache.CacheFactoryResult<T>.GetHashCode() -> int
+override Ishanova.Redis.RedisCache.CacheHealthReport.Equals(object? obj) -> bool
+override Ishanova.Redis.RedisCache.CacheHealthReport.GetHashCode() -> int
+override Ishanova.Redis.RedisCache.CacheHealthReport.ToString() -> string!
+override Ishanova.Redis.RedisCache.CacheInitializationOptions.Equals(object? obj) -> bool
+override Ishanova.Redis.RedisCache.CacheInitializationOptions.GetHashCode() -> int
+override Ishanova.Redis.RedisCache.CacheInitializationOptions.ToString() -> string!
+override Ishanova.Redis.RedisCache.CacheInitializationProgress.ToString() -> string!
+override Ishanova.Redis.RedisCache.CacheInitializationRecord<T>.GetHashCode() -> int
+override Ishanova.Redis.RedisCache.CachePurgeResult.Equals(object? obj) -> bool
+override Ishanova.Redis.RedisCache.CachePurgeResult.GetHashCode() -> int
+override Ishanova.Redis.RedisCache.CachePurgeResult.ToString() -> string!
+override Ishanova.Redis.RedisCache.CacheResult<T>.GetHashCode() -> int
+override Ishanova.Redis.RedisCache.CacheScopeInfo.Equals(object? obj) -> bool
+override Ishanova.Redis.RedisCache.CacheScopeInfo.GetHashCode() -> int
+override Ishanova.Redis.RedisCache.CacheScopeInfo.ToString() -> string!
+override Ishanova.Redis.RedisCache.CacheWriteResult.ToString() -> string!
+override Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions.Equals(object? obj) -> bool
+override Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions.GetHashCode() -> int
+override Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions.ToString() -> string!
+override Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest.Equals(object? obj) -> bool
+override Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest.GetHashCode() -> int
+override Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest.ToString() -> string!
+override Ishanova.Redis.RedisCache.Semantic.SemanticCacheResult<T>.GetHashCode() -> int
+static Ishanova.Redis.RedisCache.CacheEntryOptions.operator !=(Ishanova.Redis.RedisCache.CacheEntryOptions? left, Ishanova.Redis.RedisCache.CacheEntryOptions? right) -> bool
+static Ishanova.Redis.RedisCache.CacheEntryOptions.operator ==(Ishanova.Redis.RedisCache.CacheEntryOptions? left, Ishanova.Redis.RedisCache.CacheEntryOptions? right) -> bool
+static Ishanova.Redis.RedisCache.CacheFactoryResult<T>.Found(T value) -> Ishanova.Redis.RedisCache.CacheFactoryResult<T>
+static Ishanova.Redis.RedisCache.CacheFactoryResult<T>.NotFound() -> Ishanova.Redis.RedisCache.CacheFactoryResult<T>
+static Ishanova.Redis.RedisCache.CacheFactoryResult<T>.operator !=(Ishanova.Redis.RedisCache.CacheFactoryResult<T> left, Ishanova.Redis.RedisCache.CacheFactoryResult<T> right) -> bool
+static Ishanova.Redis.RedisCache.CacheFactoryResult<T>.operator ==(Ishanova.Redis.RedisCache.CacheFactoryResult<T> left, Ishanova.Redis.RedisCache.CacheFactoryResult<T> right) -> bool
+static Ishanova.Redis.RedisCache.CacheHealthReport.operator !=(Ishanova.Redis.RedisCache.CacheHealthReport? left, Ishanova.Redis.RedisCache.CacheHealthReport? right) -> bool
+static Ishanova.Redis.RedisCache.CacheHealthReport.operator ==(Ishanova.Redis.RedisCache.CacheHealthReport? left, Ishanova.Redis.RedisCache.CacheHealthReport? right) -> bool
+static Ishanova.Redis.RedisCache.CacheInitializationOptions.operator !=(Ishanova.Redis.RedisCache.CacheInitializationOptions? left, Ishanova.Redis.RedisCache.CacheInitializationOptions? right) -> bool
+static Ishanova.Redis.RedisCache.CacheInitializationOptions.operator ==(Ishanova.Redis.RedisCache.CacheInitializationOptions? left, Ishanova.Redis.RedisCache.CacheInitializationOptions? right) -> bool
+static Ishanova.Redis.RedisCache.CacheInitializationRecord<T>.operator !=(Ishanova.Redis.RedisCache.CacheInitializationRecord<T> left, Ishanova.Redis.RedisCache.CacheInitializationRecord<T> right) -> bool
+static Ishanova.Redis.RedisCache.CacheInitializationRecord<T>.operator ==(Ishanova.Redis.RedisCache.CacheInitializationRecord<T> left, Ishanova.Redis.RedisCache.CacheInitializationRecord<T> right) -> bool
+static Ishanova.Redis.RedisCache.CacheInitializationSource.FromAsyncEnumerable<T>(System.Collections.Generic.IAsyncEnumerable<T>! items, System.Func<T, string!>! keySelector, System.Func<T, Ishanova.Redis.RedisCache.CacheEntryOptions?>? optionsSelector = null) -> Ishanova.Redis.RedisCache.CacheInitializationSource<T>!
+static Ishanova.Redis.RedisCache.CacheInitializationSource.FromDictionary<T>(System.Collections.Generic.IEnumerable<System.Collections.Generic.KeyValuePair<string!, T>>! entries, Ishanova.Redis.RedisCache.CacheEntryOptions? options = null) -> Ishanova.Redis.RedisCache.CacheInitializationSource<T>!
+static Ishanova.Redis.RedisCache.CacheInitializationSource.FromItems<T>(System.Collections.Generic.IEnumerable<T>! items, System.Func<T, string!>! keySelector, System.Func<T, Ishanova.Redis.RedisCache.CacheEntryOptions?>? optionsSelector = null) -> Ishanova.Redis.RedisCache.CacheInitializationSource<T>!
+static Ishanova.Redis.RedisCache.CacheInitializationSource.FromJson<T>(System.IO.Stream! utf8Json, System.Func<T, string!>! keySelector, System.Func<T, Ishanova.Redis.RedisCache.CacheEntryOptions?>? optionsSelector = null, System.Text.Json.JsonSerializerOptions? serializerOptions = null) -> Ishanova.Redis.RedisCache.CacheInitializationSource<T>!
+static Ishanova.Redis.RedisCache.CacheInitializationSource.FromJsonFile<T>(string! path, System.Func<T, string!>! keySelector, System.Func<T, Ishanova.Redis.RedisCache.CacheEntryOptions?>? optionsSelector = null, System.Text.Json.JsonSerializerOptions? serializerOptions = null) -> Ishanova.Redis.RedisCache.CacheInitializationSource<T>!
+static Ishanova.Redis.RedisCache.CacheInitializationSource.FromJsonObject<T>(System.IO.Stream! utf8Json, Ishanova.Redis.RedisCache.CacheEntryOptions? options = null, System.Text.Json.JsonSerializerOptions? serializerOptions = null) -> Ishanova.Redis.RedisCache.CacheInitializationSource<T>!
+static Ishanova.Redis.RedisCache.CacheInitializationSource.FromLoader<T>(System.Func<System.Threading.CancellationToken, System.Collections.Generic.IAsyncEnumerable<Ishanova.Redis.RedisCache.CacheInitializationRecord<T>>!>! loader) -> Ishanova.Redis.RedisCache.CacheInitializationSource<T>!
+static Ishanova.Redis.RedisCache.CacheInitializationSource.FromLoader<T>(System.Func<System.Threading.CancellationToken, System.Threading.Tasks.ValueTask<System.Collections.Generic.IEnumerable<Ishanova.Redis.RedisCache.CacheInitializationRecord<T>>!>>! loader) -> Ishanova.Redis.RedisCache.CacheInitializationSource<T>!
+static Ishanova.Redis.RedisCache.CacheInitializationSource.FromPages<T>(System.Func<int, System.Threading.CancellationToken, System.Threading.Tasks.ValueTask<System.Collections.Generic.IReadOnlyCollection<T>!>>! loadPage, System.Func<T, string!>! keySelector, System.Func<T, Ishanova.Redis.RedisCache.CacheEntryOptions?>? optionsSelector = null) -> Ishanova.Redis.RedisCache.CacheInitializationSource<T>!
+static Ishanova.Redis.RedisCache.CacheInitializationSource.FromRecords<T>(System.Collections.Generic.IEnumerable<Ishanova.Redis.RedisCache.CacheInitializationRecord<T>>! records) -> Ishanova.Redis.RedisCache.CacheInitializationSource<T>!
+static Ishanova.Redis.RedisCache.CachePurgeResult.operator !=(Ishanova.Redis.RedisCache.CachePurgeResult? left, Ishanova.Redis.RedisCache.CachePurgeResult? right) -> bool
+static Ishanova.Redis.RedisCache.CachePurgeResult.operator ==(Ishanova.Redis.RedisCache.CachePurgeResult? left, Ishanova.Redis.RedisCache.CachePurgeResult? right) -> bool
+static Ishanova.Redis.RedisCache.CacheResult<T>.operator !=(Ishanova.Redis.RedisCache.CacheResult<T> left, Ishanova.Redis.RedisCache.CacheResult<T> right) -> bool
+static Ishanova.Redis.RedisCache.CacheResult<T>.operator ==(Ishanova.Redis.RedisCache.CacheResult<T> left, Ishanova.Redis.RedisCache.CacheResult<T> right) -> bool
+static Ishanova.Redis.RedisCache.CacheScopeInfo.operator !=(Ishanova.Redis.RedisCache.CacheScopeInfo? left, Ishanova.Redis.RedisCache.CacheScopeInfo? right) -> bool
+static Ishanova.Redis.RedisCache.CacheScopeInfo.operator ==(Ishanova.Redis.RedisCache.CacheScopeInfo? left, Ishanova.Redis.RedisCache.CacheScopeInfo? right) -> bool
+static Ishanova.Redis.RedisCache.HealthChecksBuilderExtensions.AddIshanovaRedisCache(this Microsoft.Extensions.DependencyInjection.IHealthChecksBuilder! builder, string? cacheName = null, string? name = null, Microsoft.Extensions.Diagnostics.HealthChecks.HealthStatus? failureStatus = null, System.Collections.Generic.IEnumerable<string!>? tags = null, System.TimeSpan? timeout = null) -> Microsoft.Extensions.DependencyInjection.IHealthChecksBuilder!
+static Ishanova.Redis.RedisCache.IshanovaRedisCache.Create(System.Action<Ishanova.Redis.RedisCache.RedisCacheRuntimeBuilder!>! configure) -> Ishanova.Redis.RedisCache.RedisCacheRuntime!
+static Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions.operator !=(Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions? left, Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions? right) -> bool
+static Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions.operator ==(Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions? left, Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions? right) -> bool
+static Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest.operator !=(Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest? left, Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest? right) -> bool
+static Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest.operator ==(Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest? left, Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest? right) -> bool
+static Ishanova.Redis.RedisCache.Semantic.SemanticCacheResult<T>.operator !=(Ishanova.Redis.RedisCache.Semantic.SemanticCacheResult<T> left, Ishanova.Redis.RedisCache.Semantic.SemanticCacheResult<T> right) -> bool
+static Ishanova.Redis.RedisCache.Semantic.SemanticCacheResult<T>.operator ==(Ishanova.Redis.RedisCache.Semantic.SemanticCacheResult<T> left, Ishanova.Redis.RedisCache.Semantic.SemanticCacheResult<T> right) -> bool
+static Ishanova.Redis.RedisCache.ServiceCollectionExtensions.AddIshanovaRedisCache(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, Microsoft.Extensions.Configuration.IConfiguration! configuration) -> Ishanova.Redis.RedisCache.IRedisCacheBuilder!
+static Ishanova.Redis.RedisCache.ServiceCollectionExtensions.AddIshanovaRedisCache(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, System.Action<Ishanova.Redis.RedisCache.RedisCacheOptions!>! configure) -> Ishanova.Redis.RedisCache.IRedisCacheBuilder!
+static Ishanova.Redis.RedisCache.ServiceCollectionExtensions.AddIshanovaRedisCache(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, string! name, Microsoft.Extensions.Configuration.IConfiguration! configuration) -> Ishanova.Redis.RedisCache.IRedisCacheBuilder!
+static Ishanova.Redis.RedisCache.ServiceCollectionExtensions.AddIshanovaRedisCache(this Microsoft.Extensions.DependencyInjection.IServiceCollection! services, string! name, System.Action<Ishanova.Redis.RedisCache.RedisCacheOptions!>! configure) -> Ishanova.Redis.RedisCache.IRedisCacheBuilder!
+~override Ishanova.Redis.RedisCache.CacheFactoryResult<T>.Equals(object obj) -> bool
+~override Ishanova.Redis.RedisCache.CacheFactoryResult<T>.ToString() -> string
+~override Ishanova.Redis.RedisCache.CacheInitializationRecord<T>.Equals(object obj) -> bool
+~override Ishanova.Redis.RedisCache.CacheInitializationRecord<T>.ToString() -> string
+~override Ishanova.Redis.RedisCache.CacheResult<T>.Equals(object obj) -> bool
+~override Ishanova.Redis.RedisCache.CacheResult<T>.ToString() -> string
+~override Ishanova.Redis.RedisCache.Semantic.SemanticCacheResult<T>.Equals(object obj) -> bool
+~override Ishanova.Redis.RedisCache.Semantic.SemanticCacheResult<T>.ToString() -> string
+Ishanova.Redis.RedisCache.Semantic.ISemanticCache.InitializeAsync<T>(System.Collections.Generic.IAsyncEnumerable<Ishanova.Redis.RedisCache.Semantic.SemanticInitializationRecord<T>>! records, Ishanova.Redis.RedisCache.Semantic.SemanticInitializationOptions? options = null, System.IProgress<Ishanova.Redis.RedisCache.CacheInitializationProgress!>? progress = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Ishanova.Redis.RedisCache.CacheInitializationResult!>
+Ishanova.Redis.RedisCache.Semantic.ISemanticCache.InitializeAsync<T>(System.Collections.Generic.IEnumerable<Ishanova.Redis.RedisCache.Semantic.SemanticInitializationRecord<T>>! records, Ishanova.Redis.RedisCache.Semantic.SemanticInitializationOptions? options = null, System.IProgress<Ishanova.Redis.RedisCache.CacheInitializationProgress!>? progress = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Ishanova.Redis.RedisCache.CacheInitializationResult!>
+Ishanova.Redis.RedisCache.Semantic.ISemanticCache.SearchAsync<T>(Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest! request, Ishanova.Redis.RedisCache.Semantic.SemanticSearchOptions? options = null, System.Threading.CancellationToken cancellationToken = default(System.Threading.CancellationToken)) -> System.Threading.Tasks.ValueTask<Ishanova.Redis.RedisCache.Semantic.SemanticSearchResult<T>!>
+Ishanova.Redis.RedisCache.Semantic.SemanticInitializationOptions
+Ishanova.Redis.RedisCache.Semantic.SemanticInitializationOptions.<Clone>$() -> Ishanova.Redis.RedisCache.Semantic.SemanticInitializationOptions!
+Ishanova.Redis.RedisCache.Semantic.SemanticInitializationOptions.DuplicateKeys.get -> Ishanova.Redis.RedisCache.CacheDuplicateKeyHandling
+Ishanova.Redis.RedisCache.Semantic.SemanticInitializationOptions.DuplicateKeys.init -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticInitializationOptions.EntryOptions.get -> Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions?
+Ishanova.Redis.RedisCache.Semantic.SemanticInitializationOptions.EntryOptions.init -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticInitializationOptions.Equals(Ishanova.Redis.RedisCache.Semantic.SemanticInitializationOptions? other) -> bool
+Ishanova.Redis.RedisCache.Semantic.SemanticInitializationOptions.Force.get -> bool
+Ishanova.Redis.RedisCache.Semantic.SemanticInitializationOptions.Force.init -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticInitializationOptions.MaxReportedFailures.get -> int
+Ishanova.Redis.RedisCache.Semantic.SemanticInitializationOptions.MaxReportedFailures.init -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticInitializationOptions.Name.get -> string!
+Ishanova.Redis.RedisCache.Semantic.SemanticInitializationOptions.Name.init -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticInitializationOptions.SemanticInitializationOptions() -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticInitializationOptions.StopOnRecordFailure.get -> bool
+Ishanova.Redis.RedisCache.Semantic.SemanticInitializationOptions.StopOnRecordFailure.init -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticInitializationRecord<T>
+Ishanova.Redis.RedisCache.Semantic.SemanticInitializationRecord<T>.Deconstruct(out Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest! Request, out T Value, out Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions? Options) -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticInitializationRecord<T>.Equals(Ishanova.Redis.RedisCache.Semantic.SemanticInitializationRecord<T> other) -> bool
+Ishanova.Redis.RedisCache.Semantic.SemanticInitializationRecord<T>.Options.get -> Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions?
+Ishanova.Redis.RedisCache.Semantic.SemanticInitializationRecord<T>.Options.init -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticInitializationRecord<T>.Request.get -> Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest!
+Ishanova.Redis.RedisCache.Semantic.SemanticInitializationRecord<T>.Request.init -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticInitializationRecord<T>.SemanticInitializationRecord() -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticInitializationRecord<T>.SemanticInitializationRecord(Ishanova.Redis.RedisCache.Semantic.SemanticCacheRequest! Request, T Value, Ishanova.Redis.RedisCache.Semantic.SemanticCacheEntryOptions? Options = null) -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticInitializationRecord<T>.Value.get -> T
+Ishanova.Redis.RedisCache.Semantic.SemanticInitializationRecord<T>.Value.init -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchMatch<T>
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchMatch<T>.Group.get -> string?
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchMatch<T>.MatchKind.get -> Ishanova.Redis.RedisCache.Semantic.SemanticMatchKind
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchMatch<T>.Prompt.get -> string?
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchMatch<T>.Similarity.get -> double
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchMatch<T>.Value.get -> T
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchMode
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchMode.ExactOnlyEmbeddingFailed = 2 -> Ishanova.Redis.RedisCache.Semantic.SemanticSearchMode
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchMode.ExactOnlyNotPermitted = 1 -> Ishanova.Redis.RedisCache.Semantic.SemanticSearchMode
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchMode.ExactOnlyNotRequested = 0 -> Ishanova.Redis.RedisCache.Semantic.SemanticSearchMode
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchMode.Similarity = 3 -> Ishanova.Redis.RedisCache.Semantic.SemanticSearchMode
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchOptions
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchOptions.<Clone>$() -> Ishanova.Redis.RedisCache.Semantic.SemanticSearchOptions!
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchOptions.AllowSemanticMatch.get -> bool
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchOptions.AllowSemanticMatch.init -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchOptions.Equals(Ishanova.Redis.RedisCache.Semantic.SemanticSearchOptions? other) -> bool
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchOptions.Group.get -> string?
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchOptions.Group.init -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchOptions.MaxResults.get -> int?
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchOptions.MaxResults.init -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchOptions.MinSimilarity.get -> double?
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchOptions.MinSimilarity.init -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchOptions.SemanticSearchOptions() -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchPolicy
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchPolicy.AllowSemanticSearch.get -> bool
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchPolicy.AllowSemanticSearch.set -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchPolicy.MaxResults.get -> int?
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchPolicy.MaxResults.set -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchPolicy.MinSimilarity.get -> double?
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchPolicy.MinSimilarity.set -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchPolicy.SemanticSearchPolicy() -> void
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchResult<T>
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchResult<T>.Failure.get -> Ishanova.Redis.RedisCache.CacheFailureReason
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchResult<T>.Matches.get -> System.Collections.Generic.IReadOnlyList<Ishanova.Redis.RedisCache.Semantic.SemanticSearchMatch<T>!>!
+Ishanova.Redis.RedisCache.Semantic.SemanticSearchResult<T>.Mode.get -> Ishanova.Redis.RedisCache.Semantic.SemanticSearchMode
+Ishanova.Redis.RedisCache.SemanticCacheOptions.AllowSemanticSearch.get -> bool
+Ishanova.Redis.RedisCache.SemanticCacheOptions.AllowSemanticSearch.set -> void
+Ishanova.Redis.RedisCache.SemanticCacheOptions.GroupPolicies.get -> System.Collections.Generic.IDictionary<string!, Ishanova.Redis.RedisCache.Semantic.SemanticSearchPolicy!>!
+Ishanova.Redis.RedisCache.SemanticCacheOptions.MaxResults.get -> int
+Ishanova.Redis.RedisCache.SemanticCacheOptions.MaxResults.set -> void
+Ishanova.Redis.RedisCache.SemanticCacheOptions.TenantPolicies.get -> System.Collections.Generic.IDictionary<string!, Ishanova.Redis.RedisCache.Semantic.SemanticSearchPolicy!>!
+override Ishanova.Redis.RedisCache.Semantic.SemanticInitializationOptions.Equals(object? obj) -> bool
+override Ishanova.Redis.RedisCache.Semantic.SemanticInitializationOptions.GetHashCode() -> int
+override Ishanova.Redis.RedisCache.Semantic.SemanticInitializationOptions.ToString() -> string!
+override Ishanova.Redis.RedisCache.Semantic.SemanticInitializationRecord<T>.GetHashCode() -> int
+override Ishanova.Redis.RedisCache.Semantic.SemanticSearchOptions.Equals(object? obj) -> bool
+override Ishanova.Redis.RedisCache.Semantic.SemanticSearchOptions.GetHashCode() -> int
+override Ishanova.Redis.RedisCache.Semantic.SemanticSearchOptions.ToString() -> string!
+static Ishanova.Redis.RedisCache.Semantic.SemanticInitializationOptions.operator !=(Ishanova.Redis.RedisCache.Semantic.SemanticInitializationOptions? left, Ishanova.Redis.RedisCache.Semantic.SemanticInitializationOptions? right) -> bool
+static Ishanova.Redis.RedisCache.Semantic.SemanticInitializationOptions.operator ==(Ishanova.Redis.RedisCache.Semantic.SemanticInitializationOptions? left, Ishanova.Redis.RedisCache.Semantic.SemanticInitializationOptions? right) -> bool
+static Ishanova.Redis.RedisCache.Semantic.SemanticInitializationRecord<T>.operator !=(Ishanova.Redis.RedisCache.Semantic.SemanticInitializationRecord<T> left, Ishanova.Redis.RedisCache.Semantic.SemanticInitializationRecord<T> right) -> bool
+static Ishanova.Redis.RedisCache.Semantic.SemanticInitializationRecord<T>.operator ==(Ishanova.Redis.RedisCache.Semantic.SemanticInitializationRecord<T> left, Ishanova.Redis.RedisCache.Semantic.SemanticInitializationRecord<T> right) -> bool
+static Ishanova.Redis.RedisCache.Semantic.SemanticSearchOptions.operator !=(Ishanova.Redis.RedisCache.Semantic.SemanticSearchOptions? left, Ishanova.Redis.RedisCache.Semantic.SemanticSearchOptions? right) -> bool
+static Ishanova.Redis.RedisCache.Semantic.SemanticSearchOptions.operator ==(Ishanova.Redis.RedisCache.Semantic.SemanticSearchOptions? left, Ishanova.Redis.RedisCache.Semantic.SemanticSearchOptions? right) -> bool
+~override Ishanova.Redis.RedisCache.Semantic.SemanticInitializationRecord<T>.Equals(object obj) -> bool
+~override Ishanova.Redis.RedisCache.Semantic.SemanticInitializationRecord<T>.ToString() -> string

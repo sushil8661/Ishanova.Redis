@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Host-less consumer (no Generic Host): the same code runs on .NET 8+ and on .NET Framework 4.8.1. -->
+  <PropertyGroup>
+    <TargetFrameworks>net8.0;net481</TargetFrameworks>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>Ishanova.Redis.RedisCache.Samples.ConsoleApp</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- A real application references the NuGet package instead: dotnet add package Ishanova.Redis.RedisCache -->
+    <ProjectReference Include="..\..\src\Ishanova.Redis.RedisCache\Ishanova.Redis.RedisCache.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Build-time only: .NET Framework reference assemblies, and polyfills for newer C# features on net481. -->
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" PrivateAssets="all" Condition="'$(TargetFramework)' == 'net481'" />
+    <PackageReference Include="PolySharp" PrivateAssets="all" />
+  </ItemGroup>
+
+</Project>

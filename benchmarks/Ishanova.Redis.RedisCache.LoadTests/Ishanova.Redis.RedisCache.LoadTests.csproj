@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- End-to-end load tests (ARCHITECTURE.md §15): open-loop load against real Redis. Never packed. -->
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <ServerGarbageCollection>true</ServerGarbageCollection>
+    <NoWarn>$(NoWarn);CS1591;CA1515;CA5394;CA1303;CA1849;CA2007</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Ishanova.Redis.RedisCache\Ishanova.Redis.RedisCache.csproj" />
+    <PackageReference Include="HdrHistogram" />
+  </ItemGroup>
+
+</Project>

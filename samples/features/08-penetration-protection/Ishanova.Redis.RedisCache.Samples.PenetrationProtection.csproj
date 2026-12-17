@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Penetration protection: cached not-found answers and a capped data source. See README.md. Settings shared by every feature sample: ../Directory.Build.props. -->
+  <PropertyGroup>
+    <RootNamespace>Ishanova.Redis.RedisCache.Samples.PenetrationProtection</RootNamespace>
+  </PropertyGroup>
+
+</Project>

@@ -1,0 +1,29 @@
+<Project>
+
+  <!--
+    Shared build settings of the feature samples (samples/features/NN-name). Each sample is a small, independent console
+    application; the files in Shared/ are compiled into every one of them, so no sample depends on another.
+  -->
+  <Import Project="$([MSBuild]::GetPathOfFileAbove('Directory.Build.props', '$(MSBuildThisFileDirectory)../'))" />
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <!-- CA1303 literal console text; CA5394 simulated data uses non-cryptographic Random. -->
+    <NoWarn>$(NoWarn);CA1303;CA5394</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- A real application references the NuGet package instead: dotnet add package Ishanova.Redis.RedisCache -->
+    <ProjectReference Include="$(MSBuildThisFileDirectory)..\..\src\Ishanova.Redis.RedisCache\Ishanova.Redis.RedisCache.csproj" />
+    <Compile Include="$(MSBuildThisFileDirectory)Shared\*.cs" Link="Shared\%(Filename)%(Extension)" />
+    <!-- Namespaces every sample uses (implicit usings are off in this repository). -->
+    <Using Include="System" />
+    <Using Include="System.Collections.Generic" />
+    <Using Include="System.Linq" />
+    <Using Include="System.Threading" />
+    <Using Include="System.Threading.Tasks" />
+    <Using Include="Ishanova.Redis.RedisCache" />
+  </ItemGroup>
+
+</Project>

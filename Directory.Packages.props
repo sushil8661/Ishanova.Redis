@@ -1,0 +1,47 @@
+<Project>
+
+  <!--
+    Floor versions: the lowest versions that ship assets for every library target framework, have no known
+    vulnerabilities and are still in Microsoft support (ARCHITECTURE.md §1.7.3). The 8.0 and 9.0 lines left support in
+    November 2026, so the Microsoft.Extensions and System.* floors are the 10.0 LTS line (supported to November 2028),
+    which still ships net462, netstandard2.0 and net8.0 assets. Microsoft.Extensions.AI.Abstractions stays at 9.5.0: it is
+    the API embedding providers implement, and its System.Text.Json dependency is raised by the floor below.
+  -->
+  <ItemGroup Label="Runtime dependencies">
+    <PackageVersion Include="StackExchange.Redis" Version="2.13.23" />
+    <PackageVersion Include="Microsoft.Extensions.DependencyInjection.Abstractions" Version="10.0.16" />
+    <PackageVersion Include="Microsoft.Extensions.DependencyInjection" Version="10.0.16" />
+    <PackageVersion Include="Microsoft.Extensions.Options" Version="10.0.16" />
+    <PackageVersion Include="Microsoft.Extensions.Options.ConfigurationExtensions" Version="10.0.16" />
+    <PackageVersion Include="Microsoft.Extensions.Logging.Abstractions" Version="10.0.16" />
+    <PackageVersion Include="Microsoft.Extensions.Hosting.Abstractions" Version="10.0.16" />
+    <PackageVersion Include="Microsoft.Extensions.Caching.Memory" Version="10.0.16" />
+    <PackageVersion Include="Microsoft.Extensions.Diagnostics.HealthChecks" Version="10.0.16" />
+    <PackageVersion Include="Microsoft.Extensions.AI.Abstractions" Version="9.5.0" />
+    <!-- Declared directly for netstandard2.0/net462: the library compiles against the version its dependencies bring on those
+         targets, but on .NET Core 3.1/5/6/7 StackExchange.Redis uses another asset group without it, which left an older
+         copy and failed at runtime (FileNotFoundException, found by the 2026-12-16 package tests). -->
+    <PackageVersion Include="Microsoft.Bcl.AsyncInterfaces" Version="10.0.16" />
+    <PackageVersion Include="System.Text.Json" Version="10.0.16" />
+    <PackageVersion Include="Microsoft.Bcl.TimeProvider" Version="10.0.16" />
+    <PackageVersion Include="System.Diagnostics.DiagnosticSource" Version="10.0.16" />
+  </ItemGroup>
+
+  <ItemGroup Label="Development-only dependencies">
+    <PackageVersion Include="Microsoft.CodeAnalysis.PublicApiAnalyzers" Version="5.6.0" />
+    <PackageVersion Include="PolySharp" Version="1.17.1" />
+    <PackageVersion Include="Microsoft.NETFramework.ReferenceAssemblies" Version="1.0.3" />
+  </ItemGroup>
+
+  <!-- Never shipped: used only by tests/ and benchmarks/ (ARCHITECTURE.md §16.0.1). -->
+  <ItemGroup Label="Test and benchmark dependencies">
+    <PackageVersion Include="xunit.v3" Version="4.0.4" />
+    <PackageVersion Include="xunit.runner.visualstudio" Version="4.0.2" />
+    <PackageVersion Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
+    <PackageVersion Include="Microsoft.Extensions.TimeProvider.Testing" Version="8.10.0" />
+    <PackageVersion Include="Microsoft.Extensions.Hosting" Version="10.0.16" />
+    <PackageVersion Include="BenchmarkDotNet" Version="0.15.8" />
+    <PackageVersion Include="HdrHistogram" Version="2.5.0" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,18 @@
+<Project>
+
+  <!-- Samples inherit the repository's build rules, so their code meets the same analyzer bar as the library. -->
+  <Import Project="$([MSBuild]::GetPathOfFileAbove('Directory.Build.props', '$(MSBuildThisFileDirectory)../'))" />
+
+  <PropertyGroup>
+    <!-- Lets the build report unnecessary usings (IDE0005); samples have no public API to document. -->
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <!--
+      Rules for reusable libraries, not applications:
+      CA2007 ConfigureAwait: application code has no reason to leave the synchronization context.
+      CA1861 constant array arguments: startup code runs once.
+      CS1591 missing XML comments: samples are not an API.
+    -->
+    <NoWarn>$(NoWarn);CA2007;CA1861;CS1591</NoWarn>
+  </PropertyGroup>
+
+</Project>

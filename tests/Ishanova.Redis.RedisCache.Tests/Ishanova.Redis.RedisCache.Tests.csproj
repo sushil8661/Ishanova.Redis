@@ -1,0 +1,64 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    One test project for every category (ARCHITECTURE.md §16.0). Unit tests always run; the other categories run when
+    their infrastructure is configured and are otherwise reported as skipped with "Pending infrastructure: ...".
+    net481 runs on the installed .NET Framework 4.8.1; net8.0 and net10.0 on the installed runtimes.
+  -->
+  <PropertyGroup>
+    <TargetFrameworks>net10.0;net8.0;net481</TargetFrameworks>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>Ishanova.Redis.RedisCache.Tests</RootNamespace>
+    <!--
+      CA1707: test names use underscores (Method_Condition_Result).
+      CA2007: xUnit v3 discourages ConfigureAwait(false) in tests (xUnit1030).
+      CA1515: xUnit discovers only public test classes.
+      CA1861, CA1859, CA5394: literal arrays, concrete locals and non-cryptographic Random are fine in test code.
+      CA1849: synchronous APIs are called deliberately to test them.
+    -->
+    <!-- Needed for IDE0005 in build; test members are not documented (CS1591). -->
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <!-- Microsoft.Extensions.TimeProvider.Testing warns on net481 (the same TFM-support check as limitation L-3); test-only. -->
+    <SuppressTfmSupportBuildWarnings>true</SuppressTfmSupportBuildWarnings>
+    <NoWarn>$(NoWarn);CS1591;CA1707;CA2007;CA1515;CA1861;CA1859;CA5394;CA1849</NoWarn>
+  </PropertyGroup>
+
+  <!--
+    By default each test target uses the library asset NuGet would pick (net8.0 or net462).
+    -p:LibraryTargetFramework=netstandard2.0 runs the same suite against the netstandard2.0 build instead: the asset that
+    .NET Core 3.1 and .NET 5-7 applications receive, which has no runtime of its own here.
+  -->
+  <ItemGroup Condition="'$(LibraryTargetFramework)' == ''">
+    <ProjectReference Include="..\..\src\Ishanova.Redis.RedisCache\Ishanova.Redis.RedisCache.csproj" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(LibraryTargetFramework)' != ''">
+    <ProjectReference Include="..\..\src\Ishanova.Redis.RedisCache\Ishanova.Redis.RedisCache.csproj"
+                      SetTargetFramework="TargetFramework=$(LibraryTargetFramework)"
+                      SkipGetTargetFrameworkProperties="true" />
+    <!-- A forced reference does not restore the library's netstandard2.0-only dependencies; a package consumer gets them
+         from the nuspec's netstandard2.0 group, so list the same packages here. -->
+    <PackageReference Include="System.Text.Json" Condition="'$(SystemTextJsonTestVersion)' == ''" />
+    <PackageReference Include="Microsoft.Bcl.TimeProvider" />
+    <PackageReference Include="Microsoft.Bcl.AsyncInterfaces" />
+    <PackageReference Include="System.Diagnostics.DiagnosticSource" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="xunit.v3" />
+    <PackageReference Include="xunit.runner.visualstudio" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="Microsoft.Extensions.TimeProvider.Testing" />
+    <PackageReference Include="Microsoft.Extensions.Hosting" />
+    <!-- X-05: -p:StackExchangeRedisTestVersion=3.x reproduces a consumer that upgrades StackExchange.Redis. -->
+    <PackageReference Include="StackExchange.Redis" VersionOverride="$(StackExchangeRedisTestVersion)" Condition="'$(StackExchangeRedisTestVersion)' != ''" />
+    <!-- StackExchange.Redis 3.5.0 brings System.Text.Json 10.0.13 (CVE-2026-128145, CVE-2026-136570); a consumer must lift it. -->
+    <PackageReference Include="System.Text.Json" VersionOverride="$(SystemTextJsonTestVersion)" Condition="'$(SystemTextJsonTestVersion)' != ''" />
+    <PackageReference Include="PolySharp" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" PrivateAssets="all" Condition="'$(TargetFramework)' == 'net481'" />
+  </ItemGroup>
+
+  <ItemGroup Condition="'$(TargetFramework)' == 'net481'">
+    <Reference Include="System.Net.Http" />
+  </ItemGroup>
+
+</Project>

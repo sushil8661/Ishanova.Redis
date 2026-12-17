@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Advanced invalidation: tags, groups, tenants, scope, soft and hard. See README.md. Settings shared by every feature sample: ../Directory.Build.props. -->
+  <PropertyGroup>
+    <RootNamespace>Ishanova.Redis.RedisCache.Samples.Invalidation</RootNamespace>
+  </PropertyGroup>
+
+</Project>

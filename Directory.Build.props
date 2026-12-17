@@ -1,0 +1,39 @@
+<Project>
+
+  <PropertyGroup Label="Language and analysis">
+    <!-- Pinned so every target framework compiles with the same language rules (ARCHITECTURE.md §1.7.4). -->
+    <LangVersion>14.0</LangVersion>
+    <Nullable>enable</Nullable>
+    <!-- Implicit usings differ per target framework; an explicit global-usings file keeps all targets identical. -->
+    <ImplicitUsings>disable</ImplicitUsings>
+    <TreatWarningsAsErrors>true</TreatWarningsAsErrors>
+    <AnalysisLevel>latest-recommended</AnalysisLevel>
+    <EnforceCodeStyleInBuild>true</EnforceCodeStyleInBuild>
+    <Deterministic>true</Deterministic>
+    <!-- Keep local source and PDB paths out of the distributable binaries. -->
+    <PathMap>$(MSBuildThisFileDirectory)=/_/</PathMap>
+  </PropertyGroup>
+
+  <PropertyGroup Label="Compatibility">
+    <!-- Supporting end-of-life runtimes is a product requirement; the SDK's EOL warning would otherwise fail the build. -->
+    <CheckEolTargetFramework>false</CheckEolTargetFramework>
+  </PropertyGroup>
+
+  <PropertyGroup Label="Packages">
+    <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
+    <NuGetAudit>true</NuGetAudit>
+    <NuGetAuditMode>all</NuGetAuditMode>
+    <!-- Only the library opts back in; tests, samples and benchmarks are never packed. -->
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <PropertyGroup Label="Ownership">
+    <Company>Ishanova Labs</Company>
+    <Copyright>Copyright © 2026 Ishanova Labs</Copyright>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(GITHUB_ACTIONS)' == 'true' Or '$(TF_BUILD)' == 'true' Or '$(CI)' == 'true'">
+    <ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
+  </PropertyGroup>
+
+</Project>

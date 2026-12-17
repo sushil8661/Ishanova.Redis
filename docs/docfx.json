@@ -1,0 +1,29 @@
+{
+  "metadata": [
+    {
+      "src": [
+        {
+          "src": "../src/Ishanova.Redis.RedisCache",
+          "files": [ "Ishanova.Redis.RedisCache.csproj" ]
+        }
+      ],
+      "dest": "api",
+      "properties": { "TargetFramework": "net8.0" },
+      "includePrivateMembers": false,
+      "namespaceLayout": "flattened"
+    }
+  ],
+  "build": {
+    "content": [
+      { "files": [ "api/**.yml", "api/index.md" ] },
+      { "files": [ "*.md", "toc.yml" ] }
+    ],
+    "output": "_site",
+    "template": [ "default", "modern" ],
+    "globalMetadata": {
+      "_appName": "Ishanova.Redis.RedisCache",
+      "_appTitle": "Ishanova.Redis.RedisCache",
+      "_enableSearch": true
+    }
+  }
+}

@@ -1,0 +1,7 @@
+#nullable enable
+override Ishanova.Redis.RedisCache.CacheFactoryTimeoutException.GetObjectData(System.Runtime.Serialization.SerializationInfo! info, System.Runtime.Serialization.StreamingContext context) -> void
+override Ishanova.Redis.RedisCache.CacheInvalidationException.GetObjectData(System.Runtime.Serialization.SerializationInfo! info, System.Runtime.Serialization.StreamingContext context) -> void
+override Ishanova.Redis.RedisCache.CacheReentrancyException.GetObjectData(System.Runtime.Serialization.SerializationInfo! info, System.Runtime.Serialization.StreamingContext context) -> void
+override Ishanova.Redis.RedisCache.CacheSourceOverloadedException.GetObjectData(System.Runtime.Serialization.SerializationInfo! info, System.Runtime.Serialization.StreamingContext context) -> void
+override Ishanova.Redis.RedisCache.CacheUnavailableException.GetObjectData(System.Runtime.Serialization.SerializationInfo! info, System.Runtime.Serialization.StreamingContext context) -> void
+override Ishanova.Redis.RedisCache.CacheWriteException.GetObjectData(System.Runtime.Serialization.SerializationInfo! info, System.Runtime.Serialization.StreamingContext context) -> void

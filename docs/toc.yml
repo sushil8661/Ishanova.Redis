@@ -1,0 +1,31 @@
+- name: Home
+  href: index.md
+- name: Implementation guide
+  href: IMPLEMENTATION-GUIDE.md
+- name: Guides
+  items:
+    - name: Configuration
+      href: CONFIGURATION.md
+    - name: Error handling
+      href: ERROR-HANDLING.md
+    - name: Lifecycle events
+      href: EVENTS.md
+    - name: Consistency guarantees
+      href: CONSISTENCY.md
+    - name: Performance characteristics
+      href: PERFORMANCE.md
+    - name: Operations and monitoring
+      href: OPERATIONS.md
+    - name: Semantic caching
+      href: SEMANTIC-CACHING.md
+- name: Status
+  items:
+    - name: Compatibility
+      href: COMPATIBILITY.md
+    - name: Benchmarks
+      href: BENCHMARKS.md
+    - name: Known limitations
+      href: KNOWN-LIMITATIONS.md
+- name: API reference
+  href: api/
+  homepage: api/index.md

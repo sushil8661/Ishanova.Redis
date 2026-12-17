@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    Machine-to-machine communication on an assembly line: two stations exchange job data through the cache, with
+    distributed write notifications (Events.EnableWriteNotifications). A demo of the notification feature, not a
+    manufacturing product: notifications are best effort, and station 3 always reads the current value and catches up
+    on anything it missed. See README.md. Settings shared by every feature sample: ../Directory.Build.props.
+  -->
+  <PropertyGroup>
+    <RootNamespace>Ishanova.Redis.RedisCache.Samples.Manufacturing</RootNamespace>
+  </PropertyGroup>
+
+</Project>

@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    A separate process for the multi-process tests (M-01 to M-03, cross-process initial load) and the cross-framework
+    interop test (X-04). The test project starts it; it is not a test project itself. net481 runs on the installed
+    .NET Framework 4.8.1, so a .NET Framework process and a .NET 10 process can share one cache scope.
+  -->
+  <PropertyGroup>
+    <TargetFrameworks>net10.0;net481</TargetFrameworks>
+    <OutputType>Exe</OutputType>
+    <RootNamespace>Ishanova.Redis.RedisCache.Worker</RootNamespace>
+    <IsPackable>false</IsPackable>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <SuppressTfmSupportBuildWarnings>true</SuppressTfmSupportBuildWarnings>
+    <!-- Test tooling: CA1303 literal strings, CA5394 non-cryptographic Random, CA2007 console app, CA1031 report every error. -->
+    <NoWarn>$(NoWarn);CS1591;CA1303;CA5394;CA2007;CA1031;CA1849;CA1515</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Ishanova.Redis.RedisCache\Ishanova.Redis.RedisCache.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <PackageReference Include="PolySharp" PrivateAssets="all" />
+    <PackageReference Include="Microsoft.NETFramework.ReferenceAssemblies" PrivateAssets="all" Condition="'$(TargetFramework)' == 'net481'" />
+  </ItemGroup>
+
+</Project>

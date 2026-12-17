@@ -1,0 +1,12 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <!--
+    Combined enterprise application caching: a product catalog API run as three independent processes that share one
+    Redis and one (simulated) database. "demo" mode starts the three processes and checks every behaviour over HTTP.
+    See README.md. Settings shared by every feature sample: ../Directory.Build.props.
+  -->
+  <PropertyGroup>
+    <RootNamespace>Ishanova.Redis.RedisCache.Samples.EnterpriseCatalog</RootNamespace>
+  </PropertyGroup>
+
+</Project>

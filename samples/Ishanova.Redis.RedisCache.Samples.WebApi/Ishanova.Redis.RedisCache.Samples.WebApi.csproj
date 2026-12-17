@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <!-- ASP.NET Core consumer: dependency injection, configuration binding, named caches, tenants, health checks. -->
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <RootNamespace>Ishanova.Redis.RedisCache.Samples.WebApi</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- A real application references the NuGet package instead: dotnet add package Ishanova.Redis.RedisCache -->
+    <ProjectReference Include="..\..\src\Ishanova.Redis.RedisCache\Ishanova.Redis.RedisCache.csproj" />
+  </ItemGroup>
+
+</Project>

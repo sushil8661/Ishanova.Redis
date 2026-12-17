@@ -1,0 +1,21 @@
+bin/
+obj/
+*.user
+.vs/
+# Local test endpoints (ARCHITECTURE.md §16.0)
+tests/infrastructure/test-endpoints.json
+TestResults/
+BenchmarkDotNet.Artifacts/
+# Local package output (dotnet pack -o artifacts/...); packages are published by the owner, never committed.
+artifacts/
+
+# Internal test evidence and local logs
+tests/results/
+*.log
+*.trx
+*.binlog
+.env
+.env.*
+!.env.example
+
+benchmarks/results/

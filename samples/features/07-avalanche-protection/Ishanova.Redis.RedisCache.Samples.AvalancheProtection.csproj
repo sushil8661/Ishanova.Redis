@@ -1,0 +1,8 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Avalanche protection: TTL jitter, early refresh, stale-while-revalidate and source limits. See README.md. Settings shared by every feature sample: ../Directory.Build.props. -->
+  <PropertyGroup>
+    <RootNamespace>Ishanova.Redis.RedisCache.Samples.AvalancheProtection</RootNamespace>
+  </PropertyGroup>
+
+</Project>
