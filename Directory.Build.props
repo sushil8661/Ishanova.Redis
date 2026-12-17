@@ -28,8 +28,8 @@
   </PropertyGroup>
 
   <PropertyGroup Label="Ownership">
-    <Company>Ishanova Labs</Company>
-    <Copyright>Copyright © 2026 Ishanova Labs</Copyright>
+    <Company>Sushil Kumar Singh</Company>
+    <Copyright>Copyright © 2026 Sushil Kumar Singh</Copyright>
   </PropertyGroup>
 
   <PropertyGroup Condition="'$(GITHUB_ACTIONS)' == 'true' Or '$(TF_BUILD)' == 'true' Or '$(CI)' == 'true'">

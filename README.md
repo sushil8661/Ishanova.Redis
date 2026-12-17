@@ -4,7 +4,7 @@
 multi-tenant isolation, outages and semantic (LLM response) caching. Your code supplies only what is specific to
 your application: how to load data, when it changes, and which cache scope it belongs to.
 
-> **Status:** 1.0.0, implemented and tested, not yet released on NuGet. Verified on .NET 10, .NET 8 and .NET
+> **Status:** 1.0.0. Verified on .NET 10, .NET 8 and .NET
 > Framework 4.8.1 against Redis 8 (standalone, Sentinel and Cluster). See [compatibility](docs/COMPATIBILITY.md) and
 > [known limitations](docs/KNOWN-LIMITATIONS.md).
 
@@ -186,9 +186,17 @@ that combines them. Each sample checks its own expected output.
 | How it works inside | [Architecture](ARCHITECTURE.md) |
 | Building, testing and contributing | [Contributing](CONTRIBUTING.md), [Security policy](SECURITY.md), [Changelog](CHANGELOG.md) |
 
+## Support & Appreciation
+
+Ishanova.Redis is completely free and open source under the MIT License, including for commercial use.
+
+If you find this library useful, a GitHub star ⭐ is all I ask for.
+
+And if you're impressed by the engineering behind it, I'm always open to exciting professional opportunities. 😉
+
 ## License
 
-MIT. Copyright (c) Ishanova Labs. See [LICENSE](LICENSE).
+MIT. Copyright © 2026 Sushil Kumar Singh. See [LICENSE](LICENSE).
 
 A credit in your application's documentation or about page is appreciated but not required, for example:
-"Caching by Ishanova.Redis.RedisCache (Ishanova Labs)".
+"Caching by Ishanova.Redis.RedisCache (Sushil Kumar Singh)".

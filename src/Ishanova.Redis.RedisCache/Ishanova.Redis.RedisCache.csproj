@@ -12,6 +12,8 @@
     <PackageId>Ishanova.Redis.RedisCache</PackageId>
     <Version>1.0.0</Version>
     <Authors>Sushil Kumar Singh</Authors>
+    <PackageProjectUrl>https://github.com/sushil8661/Ishanova.Redis</PackageProjectUrl>
+    <RepositoryUrl>https://github.com/sushil8661/Ishanova.Redis</RepositoryUrl>
     <Description>Unified Redis caching for .NET Framework and modern .NET: stampede protection, negative caching, stale-while-revalidate, O(1) tag/tenant/scope invalidation, application and tenant isolation, failover recovery, optional L1, exact LRU, and exact/semantic LLM response caching in one package.</Description>
     <PackageTags>redis;cache;caching;distributed-cache;stackexchange.redis;stampede;invalidation;semantic-cache;llm</PackageTags>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>

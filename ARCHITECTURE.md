@@ -3,7 +3,7 @@
 | | |
 |---|---|
 | **Status** | 1.0.0, implemented and tested; not yet released. Verified configurations: [docs/COMPATIBILITY.md](docs/COMPATIBILITY.md). Known limitations: [docs/KNOWN-LIMITATIONS.md](docs/KNOWN-LIMITATIONS.md). |
-| **Package** | `Ishanova.Redis.RedisCache`, MIT, Ishanova Labs |
+| **Package** | `Ishanova.Redis.RedisCache`, MIT, Sushil Kumar Singh |
 | **Solution** | `Ishanova.Redis.sln` |
 | **Frameworks** | One package, multi-targeted `netstandard2.0; net462; net8.0` (§1.7). C#, StackExchange.Redis. |
 | **Last updated** | 2026-12-15 |
@@ -309,7 +309,7 @@ Ishanova.Redis/
 ├── CHANGELOG.md
 ├── CONTRIBUTING.md                     # building, testing, coding standards, release process
 ├── SECURITY.md
-├── LICENSE                             # MIT, Ishanova Labs
+├── LICENSE                             # MIT, Sushil Kumar Singh
 ├── docs/                               # consumer documentation (index: docs/index.md)
 │   ├── IMPLEMENTATION-GUIDE.md         # step-by-step configuration with working examples
 │   ├── CONFIGURATION.md                # every option, its default and why
@@ -2069,7 +2069,7 @@ changes can be judged against the reasons.
 | D6 | Reads fail open to the data source under a concurrency limit. Write failures are reported in `CacheWriteResult` (exception opt-in), logs and metrics. Remove and invalidation failures always throw. | A cache outage should slow an application down, never make it serve stale data silently. Verified 2026-12-15 (§12.6). |
 | D7 | Exact LRU optional, disabled by default; native Redis eviction is the default | Exact LRU costs extra writes on every read. |
 | D8 | Semantic caching depends only on the Microsoft.Extensions.AI embedding abstraction. Opt-in, exact tenant/model/parameter scope, configurable threshold, per-tenant content deduplication. | Keeps the provider choice with the consumer. |
-| D9 | One multi-targeted package (§1.7). MIT, solution `Ishanova.Redis`, package `Ishanova.Redis.RedisCache`, organization Ishanova Labs, version 1.0.0. | |
+| D9 | One multi-targeted package (§1.7). MIT, solution `Ishanova.Redis`, package `Ishanova.Redis.RedisCache`, author Sushil Kumar Singh, version 1.0.0. | |
 | D10 | Infrastructure-dependent tests are written with the code and reported as pending until servers exist (§16.0). | Originally planned with Docker. The 2026-12-15 verification used Redis 8 installed natively in WSL2 instead (`tests/infrastructure/wsl/`). |
 
 ### 18.2 Technical decisions
