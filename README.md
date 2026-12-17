@@ -186,6 +186,14 @@ that combines them. Each sample checks its own expected output.
 | How it works inside | [Architecture](ARCHITECTURE.md) |
 | Building, testing and contributing | [Contributing](CONTRIBUTING.md), [Security policy](SECURITY.md), [Changelog](CHANGELOG.md) |
 
+## Support & Appreciation
+
+Ishanova.Redis is completely free and open source under the MIT License, including for commercial use.
+
+If you find this library useful, a GitHub star ⭐ is all I ask for.
+
+And if you're impressed by the engineering behind it, I'm always open to exciting professional opportunities. 😉
+
 ## License
 
 MIT. Copyright (c) Ishanova Labs. See [LICENSE](LICENSE).
